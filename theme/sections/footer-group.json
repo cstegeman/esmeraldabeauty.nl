@@ -151,7 +151,7 @@
         "section_width": "page-width",
         "gap": 20,
         "background_color": "{{ settings.color_palette.foreground }}",
-        "padding-block-start": 30,
+        "padding-block-start": 32,
         "padding-block-end": 30
       }
     },
@@ -181,11 +181,11 @@
           "type": "social-links",
           "settings": {
             "icon_color": "",
-            "facebook_url": "https://www.facebook.com/",
-            "instagram_url": "https://www.instagram.com/",
-            "youtube_url": "https://www.youtube.com/",
-            "tiktok_url": "https://www.tiktok.com/",
-            "twitter_url": "https://x.com/",
+            "facebook_url": "",
+            "instagram_url": "https://www.instagram.com/esmeraldabeauty.nl",
+            "youtube_url": "",
+            "tiktok_url": "https://www.tiktok.com/@esmeraldabeauty.nl",
+            "twitter_url": "",
             "threads_url": "",
             "linkedin_url": "",
             "bluesky_url": "",
@@ -213,9 +213,89 @@
         "padding-block-start": 20,
         "padding-block-end": 48
       }
+    },
+    "footer_menus": {
+      "type": "footer",
+      "blocks": {
+        "tekst_intro": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Esmeralda Beauty: salon, shop en academy onder één naam.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "background": false,
+            "corner_radius": 0
+          },
+          "blocks": {}
+        },
+        "menu_esmeralda": {
+          "type": "menu",
+          "settings": {
+            "menu": "esmeralda-beauty",
+            "heading": "Esmeralda Beauty",
+            "menu_spacing": 14,
+            "show_as_accordion": false,
+            "heading_preset": "h6"
+          },
+          "blocks": {}
+        },
+        "menu_klantenservice": {
+          "type": "menu",
+          "settings": {
+            "menu": "klantenservice",
+            "heading": "Klantenservice",
+            "menu_spacing": 14,
+            "show_as_accordion": false,
+            "heading_preset": "h6"
+          },
+          "blocks": {}
+        },
+        "tekst_contact": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Contact</strong></p><p><a href=\"mailto:info@esmeraldabeauty.nl\">info@esmeraldabeauty.nl</a><br><a href=\"tel:+31641421669\">06 41 42 16 69</a></p><p>Rijksweg 238<br>4255 GS Nieuwendijk</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "background": false,
+            "corner_radius": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "tekst_intro",
+        "menu_esmeralda",
+        "menu_klantenservice",
+        "tekst_contact"
+      ],
+      "name": "t:names.footer",
+      "settings": {
+        "section_width": "page-width",
+        "gap": 48,
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "padding-block-start": 64,
+        "padding-block-end": 16
+      }
     }
   },
   "order": [
+    "footer_menus",
     "footer_m9NzUG",
     "footer_utilities_jLGE8U"
   ]
