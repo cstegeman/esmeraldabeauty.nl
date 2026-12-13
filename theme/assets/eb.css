@@ -1,0 +1,12 @@
+/* Esmeralda Beauty – maatwerkstijlen. Waarden komen uit _handoff/design (huisstijl in CLAUDE.md). */
+
+/* Footer: kopjes van de menu's en de contactkolom (kleine kopjes in goud op zwart, 9,7:1) */
+.footer-content .menu__heading__default,
+.footer-content p:first-child > strong:only-child {
+  color: #d6b587;
+  font-family: var(--font-subheading--family);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
