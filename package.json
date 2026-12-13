@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "dev": "shopify theme dev --path theme",
-    "pull": "shopify theme pull --path theme --store dkyuup-xt.myshopify.com",
-    "push": "shopify theme push --path theme --store dkyuup-xt.myshopify.com",
+    "pull": "shopify theme pull --path theme --theme 214892216650 --store dkyuup-xt",
+    "push": "shopify theme push --path theme --theme 214892216650 --store dkyuup-xt",
     "check": "shopify theme check --path theme"
   },
   "repository": {
