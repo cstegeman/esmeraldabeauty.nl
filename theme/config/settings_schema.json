@@ -26,6 +26,50 @@
         "info": "t:content.inverse_logo_info"
       },
       {
+        "type": "header",
+        "content": "EB: webshop-logo en monogram"
+      },
+      {
+        "type": "image_picker",
+        "id": "eb_logo_shop",
+        "label": "Logo voor de webshop",
+        "info": "Wordt getoond in plaats van het standaardlogo op de pagina's hieronder. Leeg = overal het standaardlogo."
+      },
+      {
+        "type": "checkbox",
+        "id": "eb_logo_shop_collection",
+        "label": "Webshoplogo op collectiepagina's",
+        "default": true,
+        "visible_if": "{{ settings.eb_logo_shop != blank }}"
+      },
+      {
+        "type": "checkbox",
+        "id": "eb_logo_shop_product",
+        "label": "Webshoplogo op productpagina's",
+        "default": true,
+        "visible_if": "{{ settings.eb_logo_shop != blank }}"
+      },
+      {
+        "type": "checkbox",
+        "id": "eb_logo_shop_search",
+        "label": "Webshoplogo bij zoeken",
+        "default": true,
+        "visible_if": "{{ settings.eb_logo_shop != blank }}"
+      },
+      {
+        "type": "checkbox",
+        "id": "eb_logo_shop_cart",
+        "label": "Webshoplogo in de winkelwagen",
+        "default": true,
+        "visible_if": "{{ settings.eb_logo_shop != blank }}"
+      },
+      {
+        "type": "image_picker",
+        "id": "eb_logo_monogram",
+        "label": "Monogram naast het logo",
+        "info": "Staat links van het logo in de header. Leeg = geen monogram."
+      },
+      {
         "type": "range",
         "id": "logo_height",
         "label": "t:settings.desktop_height",

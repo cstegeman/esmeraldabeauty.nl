@@ -21,6 +21,22 @@
   endif
 
   assign alt_text_fallback = 'accessibility.home_logo_alt' | t: store_name: shop.name
+
+  # EB: webshoplogo op de gekozen sjablonen, anders het standaardlogo
+  assign header_logo = settings.logo
+  if settings.eb_logo_shop != blank
+    if template.name == 'collection' and settings.eb_logo_shop_collection
+      assign header_logo = settings.eb_logo_shop
+    elsif template.name == 'list-collections' and settings.eb_logo_shop_collection
+      assign header_logo = settings.eb_logo_shop
+    elsif template.name == 'product' and settings.eb_logo_shop_product
+      assign header_logo = settings.eb_logo_shop
+    elsif template.name == 'search' and settings.eb_logo_shop_search
+      assign header_logo = settings.eb_logo_shop
+    elsif template.name == 'cart' and settings.eb_logo_shop_cart
+      assign header_logo = settings.eb_logo_shop
+    endif
+  endif
 %}
 
 {% comment %}
@@ -43,13 +59,27 @@
   {{ block.shopify_attributes }}
 >
   {% liquid
-    assign logo_width = settings.logo_height | times: settings.logo.aspect_ratio | ceil
-    assign logo_width_mobile = settings.logo_height_mobile | times: settings.logo.aspect_ratio | ceil
+    assign logo_width = settings.logo_height | times: header_logo.aspect_ratio | ceil
+    assign logo_width_mobile = settings.logo_height_mobile | times: header_logo.aspect_ratio | ceil
     assign inverse_logo_width = settings.logo_height | times: inverse_logo.aspect_ratio | ceil
     assign inverse_logo_width_mobile = settings.logo_height_mobile | times: inverse_logo.aspect_ratio | ceil
     assign logo_style = '--header-logo-image-width: ' | append: logo_width | append: 'px;' | append: '--header-logo-image-width-mobile: ' | append: logo_width_mobile | append: 'px; --header-logo-image-height: ' | append: settings.logo_height | append: 'px; --header-logo-image-height-mobile: ' | append: settings.logo_height_mobile | append: 'px;'
     assign inverse_logo_style = '--header-logo-image-width: ' | append: inverse_logo_width | append: 'px;' | append: '--header-logo-image-width-mobile: ' | append: inverse_logo_width_mobile | append: 'px; --header-logo-image-height: ' | append: settings.logo_height | append: 'px; --header-logo-image-height-mobile: ' | append: settings.logo_height_mobile | append: 'px;'
   %}
+
+  {%- comment -%} EB: optioneel monogram links van het logo {%- endcomment -%}
+  {%- if settings.eb_logo_monogram != blank -%}
+    {%- liquid
+      assign monogram_height = settings.logo_height | times: 1.36 | round
+      assign monogram_height_mobile = settings.logo_height_mobile | times: 1.36 | round
+      assign monogram_style = '--eb-monogram-height: ' | append: monogram_height | append: 'px; --eb-monogram-height-mobile: ' | append: monogram_height_mobile | append: 'px;'
+    -%}
+    {{
+      settings.eb_logo_monogram
+      | image_url: height: 120
+      | image_tag: class: 'header-logo__monogram', alt: '', height: 60, loading: 'eager', style: monogram_style
+    }}
+  {%- endif -%}
 
   <span
     {% if use_inverse_logo %}
@@ -58,7 +88,7 @@
     data-testid="header-logo"
   >
     {% render 'image',
-      image: settings.logo,
+      image: header_logo,
       class: 'header-logo__image',
       height: settings.logo_height,
       alt_text_fallback: alt_text_fallback,
@@ -130,6 +160,17 @@
     @media screen and (min-width: 750px) {
       height: var(--header-logo-image-height);
       width: var(--header-logo-image-width);
+    }
+  }
+
+  .header-logo__monogram {
+    height: var(--eb-monogram-height-mobile);
+    width: auto;
+    margin-inline-end: 10px;
+
+    @media screen and (min-width: 750px) {
+      height: var(--eb-monogram-height);
+      margin-inline-end: 18px;
     }
   }
 

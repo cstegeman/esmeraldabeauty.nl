@@ -217,25 +217,6 @@
     "footer_menus": {
       "type": "footer",
       "blocks": {
-        "tekst_intro": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Esmeralda Beauty: salon, shop en academy onder één naam.</p>",
-            "width": "100%",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "rte",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "background": false,
-            "corner_radius": 0
-          },
-          "blocks": {}
-        },
         "menu_esmeralda": {
           "type": "menu",
           "settings": {
@@ -276,10 +257,62 @@
             "corner_radius": 0
           },
           "blocks": {}
+        },
+        "groep_intro": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "gap": 20,
+            "width": "fill",
+            "height": "fit"
+          },
+          "blocks": {
+            "logo_footer": {
+              "type": "image",
+              "settings": {
+                "image": "shopify://shop_images/logo-esmeralda-beauty.png",
+                "image_ratio": "adapt",
+                "width": "custom",
+                "custom_width": 70,
+                "width_mobile": "custom",
+                "custom_width_mobile": 50,
+                "link": ""
+              },
+              "blocks": {}
+            },
+            "tekst_intro": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Esmeralda Beauty: salon, shop en academy onder één naam.</p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "background": false,
+                "corner_radius": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "logo_footer",
+            "tekst_intro"
+          ]
         }
       },
       "block_order": [
-        "tekst_intro",
+        "groep_intro",
         "menu_esmeralda",
         "menu_klantenservice",
         "tekst_contact"
