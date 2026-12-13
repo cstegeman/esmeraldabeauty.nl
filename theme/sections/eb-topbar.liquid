@@ -8,10 +8,12 @@
 
 {%- assign menu = linklists[section.settings.menu] -%}
 
+{%- comment -%} EB: de achtergrond staat op het buitenste element; Horizon maakt .section in groepen transparant. {%- endcomment -%}
 <div
-  class="eb-topbar section section--{{ section.settings.section_width }}"
+  class="eb-topbar"
   style="--eb-topbar-bg: {{ section.settings.background_color }}; --eb-topbar-text: {{ section.settings.text_color }}; --eb-topbar-accent: {{ section.settings.accent_color }}; --eb-topbar-line: {{ section.settings.divider_color }};"
 >
+  <div class="section section--{{ section.settings.section_width }}">
   <div class="eb-topbar__inner">
     {%- if menu != blank and menu.links.size > 0 -%}
       <nav class="eb-topbar__nav" aria-label="{{ menu.title | escape }}">
@@ -56,6 +58,7 @@
         </a>
       {%- endif -%}
     </div>
+  </div>
   </div>
 </div>
 
@@ -121,8 +124,7 @@
     {
       "type": "link_list",
       "id": "menu",
-      "label": "Menu (links)",
-      "default": "bovenbalk"
+      "label": "Menu (links)"
     },
     {
       "type": "header",
