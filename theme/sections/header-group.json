@@ -129,7 +129,12 @@
     },
     "eb_topbar": {
       "type": "eb-topbar",
-      "settings": {}
+      "settings": {
+        "menu": "bovenbalk",
+        "link_1_text": "Afspraak maken",
+        "link_1_url": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
+        "link_2_text": "Voor professionals"
+      }
     }
   },
   "order": [
