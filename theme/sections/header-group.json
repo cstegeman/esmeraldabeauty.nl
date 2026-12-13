@@ -126,10 +126,15 @@
         "collection_inverse_logo": false,
         "text_color_transparent_collection": ""
       }
+    },
+    "eb_topbar": {
+      "type": "eb-topbar",
+      "settings": {}
     }
   },
   "order": [
     "header_announcements_9jGBFp",
+    "eb_topbar",
     "header_section"
   ]
 }

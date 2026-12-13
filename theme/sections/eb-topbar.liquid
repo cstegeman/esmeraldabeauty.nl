@@ -1,0 +1,194 @@
+{% comment %}
+  Section contract.
+  Smalle zwarte balk boven de hoofdheader: links het menu Salon · Shop · Academy, rechts twee losse links.
+  Verborgen op mobiel (zoals in het ontwerp). Staat in de header-groep tussen aankondigingsbalk en header.
+  @example
+  Menu "bovenbalk", rechts "Afspraak maken" en "Voor professionals".
+{% endcomment %}
+
+{%- assign menu = linklists[section.settings.menu] -%}
+
+<div
+  class="eb-topbar section section--{{ section.settings.section_width }}"
+  style="--eb-topbar-bg: {{ section.settings.background_color }}; --eb-topbar-text: {{ section.settings.text_color }}; --eb-topbar-accent: {{ section.settings.accent_color }}; --eb-topbar-line: {{ section.settings.divider_color }};"
+>
+  <div class="eb-topbar__inner">
+    {%- if menu != blank and menu.links.size > 0 -%}
+      <nav class="eb-topbar__nav" aria-label="{{ menu.title | escape }}">
+        {%- for link in menu.links -%}
+          {%- liquid
+            assign is_external = false
+            if link.url contains '://'
+              unless link.url contains request.host
+                assign is_external = true
+              endunless
+            endif
+          -%}
+          <a
+            href="{{ link.url }}"
+            class="eb-topbar__link{% if link.active or link.child_active %} eb-topbar__link--active{% endif %}"
+            {% if link.active or link.child_active %}aria-current="page"{% endif %}
+            {% if is_external %}target="_blank" rel="noopener"{% endif %}
+          >
+            {{- link.title | escape -}}
+          </a>
+        {%- endfor -%}
+      </nav>
+    {%- endif -%}
+
+    <div class="eb-topbar__extra">
+      {%- if section.settings.link_1_url != blank and section.settings.link_1_text != blank -%}
+        <a
+          class="eb-topbar__link"
+          href="{{ section.settings.link_1_url }}"
+          {% if section.settings.link_1_url contains '://' %}target="_blank" rel="noopener"{% endif %}
+        >
+          {{- section.settings.link_1_text | escape -}}
+        </a>
+      {%- endif -%}
+      {%- if section.settings.link_2_url != blank and section.settings.link_2_text != blank -%}
+        <a
+          class="eb-topbar__link"
+          href="{{ section.settings.link_2_url }}"
+          {% if section.settings.link_2_url contains '://' %}target="_blank" rel="noopener"{% endif %}
+        >
+          {{- section.settings.link_2_text | escape -}}
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+  .eb-topbar {
+    display: none;
+    background: var(--eb-topbar-bg);
+    border-block-end: 1px solid var(--eb-topbar-line);
+  }
+
+  @media screen and (min-width: 750px) {
+    .eb-topbar {
+      display: block;
+    }
+  }
+
+  .eb-topbar__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 24px;
+    min-height: 44px;
+  }
+
+  .eb-topbar__nav,
+  .eb-topbar__extra {
+    display: flex;
+    align-items: stretch;
+    gap: 36px;
+  }
+
+  .eb-topbar__extra {
+    gap: 28px;
+  }
+
+  .eb-topbar__link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--eb-topbar-text);
+    font-family: var(--font-subheading--family);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-block-end: 1px solid transparent;
+  }
+
+  .eb-topbar__link:hover,
+  .eb-topbar__link--active {
+    color: var(--eb-topbar-accent);
+  }
+
+  .eb-topbar__link--active {
+    border-block-end-color: var(--eb-topbar-accent);
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "EB Bovenbalk",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu (links)",
+      "default": "bovenbalk"
+    },
+    {
+      "type": "header",
+      "content": "Links rechts"
+    },
+    {
+      "type": "text",
+      "id": "link_1_text",
+      "label": "Tekst link 1",
+      "default": "Afspraak maken"
+    },
+    {
+      "type": "url",
+      "id": "link_1_url",
+      "label": "Link 1",
+      "default": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb"
+    },
+    {
+      "type": "text",
+      "id": "link_2_text",
+      "label": "Tekst link 2",
+      "default": "Voor professionals"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2 (leeg = niet tonen)"
+    },
+    {
+      "type": "header",
+      "content": "Kleuren"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Achtergrond",
+      "default": "#111111"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Tekst",
+      "default": "#BDB3A5"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Actief en hover",
+      "default": "#D6B587"
+    },
+    {
+      "type": "color",
+      "id": "divider_color",
+      "label": "Lijn onderaan",
+      "default": "#2B2621"
+    },
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "Breedte",
+      "options": [
+        { "value": "page-width", "label": "Paginabreedte" },
+        { "value": "full-width", "label": "Volledige breedte" }
+      ],
+      "default": "page-width"
+    }
+  ]
+}
+{% endschema %}
