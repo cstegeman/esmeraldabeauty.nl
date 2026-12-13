@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Esmeralda Beauty Shop – Product</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5EFE5;font-family:'Jost',system-ui,sans-serif;color:#1A1714}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.78}
+.btn-gold:hover{background:#E2C79F;opacity:1}
+.btn-line:hover{background:#D6B587;color:#111111;opacity:1}
+.btn-dark:hover{background:#2A2622;opacity:1}
+.btn-line-dark:hover{background:#111111;color:#F5EFE5 !important;opacity:1}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+details[open] .plus{transform:rotate(45deg)}
+input::placeholder{color:#6B6153}
+.dark-in::placeholder{color:#A99F90}
+@media (max-width:1000px){.hide-t{display:none !important}}
+@media (max-width:760px){.hide-m{display:none !important}.wrap{padding-left:20px !important;padding-right:20px !important}}
+</style>
+</helmet>
+<div style="background:#D6B587;color:#111111;font-size:13px;letter-spacing:.04em;text-align:center;padding:10px 20px;line-height:1.4">Gratis verzending vanaf € [bedrag] &nbsp;·&nbsp; Afhalen op afspraak in de salon &nbsp;·&nbsp; Persoonlijk verzonden door Esmeralda</div>
+<header style="background:#111111;color:#F5EFE5">
+<div class="hide-m" style="border-bottom:1px solid #2B2621">
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:0 40px;box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;gap:24px;height:44px;font-size:12px;letter-spacing:.2em;text-transform:uppercase">
+<nav aria-label="Onderdelen van Esmeralda Beauty" style="display:flex;gap:36px;align-items:center;height:100%">
+<a href="#" style="color:#BDB3A5">Salon</a>
+<a href="#" style="color:#D6B587;border-bottom:1px solid #D6B587;display:flex;align-items:center;height:100%;box-sizing:border-box;padding-top:1px">Shop</a>
+<a href="#" style="color:#BDB3A5">Academy</a>
+</nav>
+<div style="display:flex;gap:28px;color:#BDB3A5"><a href="#">Afspraak maken</a><a href="#">Voor professionals</a></div>
+</div>
+</div>
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:0 40px;box-sizing:border-box;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;height:96px">
+<label class="hide-m" style="display:flex;align-items:center;gap:12px;border-bottom:1px solid #3A342D;width:260px;height:40px">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D6B587" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+<input class="dark-in" type="search" aria-label="Zoek producten" placeholder="Zoek producten" style="background:transparent;border:0;outline:0;color:#F5EFE5;font-family:'Jost',sans-serif;font-size:14px;flex:1;min-width:0">
+</label>
+<a href="Main.dc.html" aria-label="Esmeralda Beauty Shop, naar de homepage" style="display:flex;align-items:center;gap:18px;grid-column:2"><img src="../beelden/logos/eb-monogram-goud.png" alt="" style="height:60px;width:auto;display:block"><img src="../beelden/logos/wordmark-shop.png" alt="" style="height:44px;width:auto;display:block"></a>
+<div style="display:flex;justify-content:flex-end;align-items:center;gap:28px;grid-column:3">
+<a href="#" class="hide-m" style="display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Account</a>
+<a href="#" style="display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;text-transform:uppercase" aria-label="Winkelwagen, 0 producten"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span style="color:#D6B587">0</span></a>
+</div>
+</div>
+<nav class="hide-m" aria-label="Productcategorieën" style="border-top:1px solid #2B2621">
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:0 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;padding-top:18px;padding-bottom:18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase">
+<a href="#">Nieuw</a><a href="#">Merken</a><a href="#">Gelpolish</a><a href="#">BIAB</a><a href="#">Gelpotjes</a><a href="#">Primer &amp; top</a><a href="#">Nail art</a><a href="#">Penselen</a><a href="#">Apparatuur</a><a href="#">Cadeaubonnen</a><a href="#" style="color:#D6B587">Professionals</a>
+</div>
+</nav>
+</header>
+<section aria-label="Waarom bestellen bij Esmeralda" style="background:#EFE5D6;border-bottom:1px solid #E0D2BE">
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:18px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px"><div style="display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.03em;color:#3B342B"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Veilig betalen met iDEAL</div><div style="display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.03em;color:#3B342B"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><path d="M4 5h16v11H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/></svg>Persoonlijk advies van Esmeralda</div><div style="display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.03em;color:#3B342B"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Afhalen op afspraak in Nieuwendijk</div><div style="display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.03em;color:#3B342B"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><path d="M10 3h4v4h-4z"/><path d="M8 7h8l1 4v9a1 1 0 01-1 1H8a1 1 0 01-1-1v-9l1-4z"/></svg>Professionele nagelproducten</div></div>
+</section>
+<main style="background:#F5EFE5">
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:32px 40px 96px;box-sizing:border-box;display:flex;flex-direction:column;gap:40px">
+<nav aria-label="Kruimelpad" style="font-size:13px;color:#6B6153;display:flex;gap:10px;flex-wrap:wrap"><a href="Main.dc.html">Home</a><span aria-hidden="true">/</span><a href="Shop.dc.html">Shop</a><span aria-hidden="true">/</span><a href="Shop.dc.html">Gelpolish</a><span aria-hidden="true">/</span><span style="color:#1A1714">D Polish Red Romance</span></nav>
+<div style="display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<img src="../beelden/producten/d-polish-red-romance.jpg" alt="D Polish Red Romance" style="width:100%;aspect-ratio:1 / 1;background:#EFE5D6;object-fit:cover;object-position:center;display:block">
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px"><img src="../beelden/producten/d-polish-red-romance.jpg" alt="D Polish Red Romance, voorkant" style="width:100%;aspect-ratio:1 / 1;background:#EFE5D6;object-fit:cover;object-position:center;display:block"><img src="../beelden/producten/d-polish-red-romance-kleurstaal.png" alt="D Polish Red Romance, kleurstaal" style="width:100%;aspect-ratio:1 / 1;background:#EFE5D6;object-fit:cover;object-position:center;display:block"><div data-picture-slot style="width:100%;aspect-ratio:1 / 1;background:#EFE5D6;color:#5B4524;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-align:center">Foto 3</div><div data-picture-slot style="width:100%;aspect-ratio:1 / 1;background:#EFE5D6;color:#5B4524;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-align:center">Foto 4</div></div>
+</div>
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#7F6032;font-weight:500">By Donja · Gelpolish</span>
+<h1 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:60px;line-height:1.02">D Polish Red Romance</h1>
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-size:30px;color:#1A1714">€ 16,95</span><span style="font-size:13px;color:#6B6153">incl. btw</span></div>
+<div style="display:flex;align-items:center;gap:10px;font-size:14px;color:#2F6B3F"><span aria-hidden="true" style="width:8px;height:8px;border-radius:50%;background:#2F6B3F"></span>Op voorraad, voor [datum] besteld is snel verzonden</div>
+</div>
+<p style="margin:0;font-size:17px;line-height:1.7;color:#4A4236">Een diepe rode gelpolish met een egale uitstraling. Draag deze kleur afzonderlijk of combineer haar met andere D Polish-kleuren voor een persoonlijk nageldesign.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;border:1px solid #BFAF95;background:#FBF6EF;height:56px">
+<button type="button" aria-label="Minder" style="width:48px;height:100%;border:0;background:transparent;font-size:22px;cursor:pointer">−</button><span style="width:40px;text-align:center;font-size:16px">1</span><button type="button" aria-label="Meer" style="width:48px;height:100%;border:0;background:transparent;font-size:22px;cursor:pointer">+</button></div>
+<button class="btn-dark" type="button" style="flex:1 1 220px;height:56px;padding:0 36px;background:#111111;color:#F5EFE5;border:0;font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer">In winkelwagen</button>
+</div>
+<div style="display:flex;flex-direction:column;gap:14px;padding:24px 0;border-top:1px solid #D2C3AB;border-bottom:1px solid #D2C3AB">
+<div style="display:flex;gap:14px;align-items:center;font-size:15px;color:#3B342B"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><path d="M3 7l9-4 9 4v10l-9 4-9-4V7z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Persoonlijk verzonden door Esmeralda, met track &amp; trace</div>
+<div style="display:flex;gap:14px;align-items:center;font-size:15px;color:#3B342B"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Afhalen op afspraak in de salon mogelijk</div>
+<div style="display:flex;gap:14px;align-items:center;font-size:15px;color:#3B342B"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7F6032" stroke-width="1.4" aria-hidden="true" style="flex:none"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Veilig betalen met iDEAL</div>
+</div>
+<div style="display:flex;flex-direction:column;border-top:1px solid #D2C3AB;margin-top:-24px">
+<details style="border-bottom:1px solid #D2C3AB;padding:20px 0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500">Omschrijving<span class="plus" aria-hidden="true" style="font-size:24px;color:#7F6032;transition:transform .2s;flex:none">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#5E5547">D Polish Red Romance van By Donja: een diepe rode gelpolish met een egale uitstraling. Dit product is los verkrijgbaar; je ontvangt één flesje, niet de volledige set. [Inhoud in ml aanvullen.]</p></details>
+<details style="border-bottom:1px solid #D2C3AB;padding:20px 0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500">Gebruik<span class="plus" aria-hidden="true" style="font-size:24px;color:#7F6032;transition:transform .2s;flex:none">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#5E5547">[Gebruiksaanwijzing van By Donja.]</p></details>
+<details style="border-bottom:1px solid #D2C3AB;padding:20px 0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500">Ingrediënten en veiligheid<span class="plus" aria-hidden="true" style="font-size:24px;color:#7F6032;transition:transform .2s;flex:none">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#5E5547">[Ingrediëntenlijst en veiligheidsinformatie, verplicht voor cosmetica.]</p></details>
+<details style="border-bottom:1px solid #D2C3AB;padding:20px 0"><summary style="display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500">Verzenden en retourneren<span class="plus" aria-hidden="true" style="font-size:24px;color:#7F6032;transition:transform .2s;flex:none">+</span></summary><p style="margin:14px 0 0;font-size:16px;line-height:1.7;color:#5E5547">Esmeralda verzendt zelf. Je hebt 14 dagen bedenktijd volgens de wettelijke regels. [Verzendkosten en retourvoorwaarden invullen.]</p></details>
+</div>
+</div>
+</div>
+</div>
+<section style="background:#EFE5D6">
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:88px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px"><span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#7F6032;font-weight:500">Ook interessant</span><h2 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:48px;line-height:1.1">Bij dit product</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px">
+<sc-for list="{{related}}" as="p" hint-placeholder-count="4">
+<article style="display:flex;flex-direction:column;gap:16px">
+<div style="width:100%;aspect-ratio:1 / 1;background:#F5EFE5;color:#5B4524;display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase">Productfoto</div>
+<div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7F6032">{{p.cat}}</span><h3 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:26px"><a href="Product.dc.html">{{p.name}}</a></h3><span style="font-size:16px;color:#3B342B">€ {{p.price}}</span></div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+</main>
+<footer style="background:#111111;color:#F5EFE5">
+<div class="wrap" style="max-width:1280px;margin:0 auto;padding:88px 40px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:64px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px;grid-column:span 2;min-width:min(280px,100%)">
+<img src="../beelden/logos/logo-esmeralda-beauty.png" alt="Esmeralda Beauty – Passion, Expertise, Excellence" style="width:220px;height:auto;display:block">
+<p style="margin:0;font-size:15px;line-height:1.7;color:#BDB3A5;max-width:380px;font-weight:300">Esmeralda Beauty: salon, shop en academy onder één naam.</p>
+</div>
+<nav aria-label="Esmeralda Beauty" style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#BDB3A5">
+<span style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D6B587;margin-bottom:6px">Esmeralda Beauty</span>
+<a href="#">Salon</a><a href="#">Shop</a><a href="#">Academy</a><a href="Over.dc.html">Over Esmeralda</a>
+</nav>
+<nav aria-label="Klantenservice" style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#BDB3A5">
+<span style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D6B587;margin-bottom:6px">Klantenservice</span>
+<a href="#">Verzenden &amp; afhalen</a><a href="#">Retourneren</a><a href="#">Veelgestelde vragen</a><a href="#">Contact</a>
+</nav>
+<div style="display:flex;flex-direction:column;gap:14px;font-size:15px;color:#BDB3A5">
+<span style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D6B587;margin-bottom:6px">Contact</span>
+<a href="mailto:info@esmeraldabeauty.nl">info@esmeraldabeauty.nl</a><a href="tel:+31641421669">06 41 42 16 69</a><address style="font-style:normal;line-height:1.6">Rijksweg 238<br>4255 GS Nieuwendijk</address><a href="https://www.instagram.com/esmeraldabeauty.nl" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;color:#D6B587;margin-top:6px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a><a href="https://www.tiktok.com/@esmeraldabeauty.nl" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;color:#D6B587"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg>TikTok</a>
+</div>
+</div>
+<div style="border-top:1px solid #2B2621;padding-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;font-size:13px;color:#9C9283">
+<span>© 2026 Esmeralda Beauty · KvK 86892355 · btw NL004320719B29</span>
+<span style="display:flex;gap:24px;flex-wrap:wrap"><a href="#">Algemene voorwaarden</a><a href="#">Privacyverklaring</a><a href="#">Retourbeleid</a></span>
+<span style="display:flex;gap:10px;align-items:center"><span style="border:1px solid #3A342D;padding:6px 12px;color:#BDB3A5;font-size:12px;letter-spacing:.1em">iDEAL</span><span style="border:1px solid #3A342D;padding:6px 12px;color:#BDB3A5;font-size:12px;letter-spacing:.1em">[overige methoden]</span></span>
+</div>
+</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { related: [
+      { name: 'D Polish Lady Rouge', cat: 'Gelpolish', price: '16,95' },
+      { name: 'D Polish Red Temptation', cat: 'Gelpolish', price: '16,95' },
+      { name: 'D Base', cat: 'Base, primer & top', price: '16,95' },
+      { name: 'D Top Gloss', cat: 'Base, primer & top', price: '16,95' }
+    ] };
+  }
+}
+</script>
+</body>
+</html>
