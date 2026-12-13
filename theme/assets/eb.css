@@ -10,3 +10,12 @@
   letter-spacing: 0.24em;
   text-transform: uppercase;
 }
+
+/* Header: categoriebalk in kleine hoofdletters met ruime letterspatiëring; "Professionals" in goud */
+.menu-list__link {
+  letter-spacing: 0.14em;
+}
+
+.menu-list__link[href*='professionals'] {
+  color: #d6b587;
+}
