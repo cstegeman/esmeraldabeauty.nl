@@ -57,3 +57,38 @@
   background: #8c5a58;
   color: #ffffff;
 }
+
+/* Productkaart: knop "In winkelwagen" altijd zichtbaar als zwarte balk onderaan de foto (desktop) */
+@media screen and (min-width: 750px) {
+  product-card button.quick-add__button {
+    inset-inline: 0;
+    inset-block-end: 0;
+    width: auto;
+    max-inline-size: none;
+    height: 3rem;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: #111111;
+    color: #f5efe5;
+    opacity: 1;
+    backdrop-filter: none;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  product-card button.quick-add__button:is(:hover, :focus-visible) {
+    width: auto;
+    padding-inline-end: 0;
+    scale: 1;
+    background: #2b2621;
+  }
+
+  product-card button.quick-add__button:disabled {
+    opacity: 0.6;
+  }
+}
