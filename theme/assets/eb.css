@@ -46,3 +46,14 @@
   justify-items: center !important;
   row-gap: 0.25rem;
 }
+
+/* Productlabels "Nieuw" en "Bijna uitverkocht" (tags nieuw en bijna-uitverkocht) */
+.product-badges__badge.eb-badge--new {
+  background: #d6b587;
+  color: #111111;
+}
+
+.product-badges__badge.eb-badge--low {
+  background: #8c5a58;
+  color: #ffffff;
+}

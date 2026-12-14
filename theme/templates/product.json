@@ -133,13 +133,13 @@
                     "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "h3",
-                    "font": "var(--font-body--family)",
+                    "font": "var(--font-heading--family)",
                     "font_size": "1rem",
                     "line_height": "normal",
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
-                    "text_color": "",
+                    "text_color": "#111111",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -263,12 +263,6 @@
                     "custom_button_border": "{{ settings.color_palette.background }}"
                   },
                   "blocks": {}
-                },
-                "accelerated-checkout": {
-                  "type": "accelerated-checkout",
-                  "static": true,
-                  "settings": {},
-                  "blocks": {}
                 }
               },
               "block_order": []
@@ -288,7 +282,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "text_color": "",
+                "text_color": "#4A4236",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -298,14 +292,138 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
+            },
+            "eb_eyebrow": {
+              "type": "text",
+              "settings": {
+                "text": "<p>{{ closest.product.vendor }}</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "eb_btw": {
+              "type": "text",
+              "settings": {
+                "text": "<p>incl. btw</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236",
+                "font_size": "0.875rem"
+              }
+            },
+            "eb_zekerheden": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 8,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "eb_1": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Persoonlijk verzonden door Esmeralda, met track &amp; trace</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111",
+                    "font_size": "0.875rem"
+                  }
+                },
+                "eb_2": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Afhalen op afspraak in de salon mogelijk</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111",
+                    "font_size": "0.875rem"
+                  }
+                },
+                "eb_3": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Veilig betalen met iDEAL</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111",
+                    "font_size": "0.875rem"
+                  }
+                }
+              },
+              "block_order": [
+                "eb_1",
+                "eb_2",
+                "eb_3"
+              ]
+            },
+            "eb_uitklap": {
+              "type": "accordion",
+              "settings": {
+                "icon": "plus",
+                "dividers": true,
+                "type_preset": "h6"
+              },
+              "blocks": {
+                "eb_4": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Verzenden en retourneren"
+                  },
+                  "blocks": {
+                    "eb_5": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Esmeralda verzendt zelf. Je hebt 14 dagen bedenktijd volgens de wettelijke regels.</p>",
+                        "type_preset": "rte",
+                        "width": "100%",
+                        "alignment": "left",
+                        "max_width": "normal"
+                      }
+                    }
+                  },
+                  "block_order": [
+                    "eb_5"
+                  ]
+                }
+              },
+              "block_order": [
+                "eb_4"
+              ]
             }
           },
           "block_order": [
+            "eb_eyebrow",
             "group_icgrde",
+            "eb_btw",
             "divider_VJhene",
             "variant_picker_R3rGDr",
+            "text_aEtTtq",
             "buy_buttons_eYQEYi",
-            "text_aEtTtq"
+            "eb_zekerheden",
+            "eb_uitklap"
           ]
         }
       },
@@ -327,16 +445,31 @@
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
       "blocks": {
+        "eb_eyebrow": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Ook interessant</p>",
+            "type_preset": "custom",
+            "width": "fit-content",
+            "alignment": "left",
+            "max_width": "normal",
+            "text_color": "#7F6032",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "letter_spacing": "loose",
+            "case": "uppercase"
+          }
+        },
         "text_cbcgyb": {
           "type": "text",
           "name": "t:names.header",
           "settings": {
-            "text": "<h3>You may also like </h3>",
+            "text": "<h3>Bij dit product</h3>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
             "type_preset": "h4",
-            "font": "var(--font-body--family)",
+            "font": "var(--font-heading--family)",
             "font_size": "1rem",
             "line_height": "normal",
             "letter_spacing": "normal",
@@ -444,6 +577,7 @@
         }
       },
       "block_order": [
+        "eb_eyebrow",
         "text_cbcgyb"
       ],
       "name": "t:names.product_recommendations",
