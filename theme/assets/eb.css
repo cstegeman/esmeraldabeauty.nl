@@ -20,11 +20,6 @@
   color: #d6b587;
 }
 
-/* Header: bij scrollen verdwijnt het logo (ruimte besparen); zoeken, account en winkelwagen blijven staan */
-.header[data-sticky-state='active'] .header-logo {
-  display: none;
-}
-
 /* Header: rij met categorieën iets ruimer */
 .header__row--bottom .menu-list__link {
   padding-block: 0.5rem;
