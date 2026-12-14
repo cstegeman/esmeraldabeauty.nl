@@ -105,10 +105,10 @@
         "divider_color": "{{ settings.color_palette.color1 }}",
         "border_width": 0,
         "bottom_border_color": "",
-        "actions_display_style": "icon",
-        "actions_font_size": "0.875rem",
+        "actions_display_style": "text",
+        "actions_font_size": "0.8125rem",
         "actions_font": "body",
-        "actions_text_case": "none",
+        "actions_text_case": "uppercase",
         "background_color_top": "{{ settings.color_palette.foreground }}",
         "text_color_top": "",
         "background_color_bottom": "{{ settings.color_palette.foreground }}",
@@ -131,9 +131,9 @@
       "type": "eb-topbar",
       "settings": {
         "menu": "bovenbalk",
-        "link_1_text": "Afspraak maken",
-        "link_1_url": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
-        "link_2_text": "Voor professionals"
+        "link_1_text": "Voor professionals",
+        "link_1_url": "/pages/professionals",
+        "link_2_text": ""
       }
     }
   },

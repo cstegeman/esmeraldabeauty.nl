@@ -19,3 +19,19 @@
 .menu-list__link[href*='professionals'] {
   color: #d6b587;
 }
+
+/* Header: bij scrollen verdwijnt het logo (ruimte besparen); zoeken, account en winkelwagen blijven staan */
+.header[data-sticky-state='active'] .header-logo {
+  display: none;
+}
+
+/* Header: rij met categorieën iets ruimer */
+.header__row--bottom .menu-list__link {
+  padding-block: 0.5rem;
+}
+
+/* Header: zoeken, account en winkelwagen als tekst met dezelfde letterspatiëring als het menu */
+.header-actions__text-style,
+.search-action--text .header-actions__action {
+  letter-spacing: 0.14em;
+}

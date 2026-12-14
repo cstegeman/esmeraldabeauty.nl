@@ -207,7 +207,7 @@
     },
     "errors": "Fouten",
     "price_from": "Vanaf {{ price }}",
-    "search": "Zoekopdracht",
+    "search": "Zoeken",
     "search_results_no_results_check_spelling": "Geen resultaten gevonden voor '{{ terms }}'. Controleer de spelling of gebruik een ander woord of een andere zin.",
     "featured_products": "Uitgelichte producten",
     "filters": "Filters",
