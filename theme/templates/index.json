@@ -8,90 +8,655 @@
  * ------------------------------------------------------------
  */{
   "sections": {
-    "hero_jVaWmY": {
-      "type": "hero",
+    "opening": {
+      "type": "section",
       "blocks": {
-        "text_YLPk4p": {
-          "type": "text",
-          "name": "t:names.heading",
+        "b_1": {
+          "type": "group",
           "settings": {
-            "text": "<p>Browse our latest products</p>",
-            "text_color": "{{ settings.color_palette.background }}",
-            "width": "fit-content",
-            "max_width": "normal",
-            "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-body--family)",
-            "font_size": "1rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
+            "content_direction": "column",
+            "gap": 24,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
             "padding-inline-end": 0
           },
-          "blocks": {}
-        },
-        "button_H9gpTf": {
-          "type": "button",
-          "name": "t:names.button",
-          "settings": {
-            "label": "Shop all",
-            "link": "shopify://collections/all",
-            "open_in_new_tab": false,
-            "style_class": "button-custom",
-            "custom_button_background": "rgba(0,0,0,0)",
-            "custom_button_text": "{{ settings.color_palette.background }}",
-            "custom_button_border": "{{ settings.color_palette.background }}",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100
+          "blocks": {
+            "b_2": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Esmeralda Beauty</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#D6B587",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_3": {
+              "type": "text",
+              "settings": {
+                "text": "<h1>Beauty met passie, <em>expertise</em> en excellentie.</h1>",
+                "type_preset": "h1",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "narrow",
+                "text_color": "#F5EFE5"
+              }
+            },
+            "b_4": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Eén naam, drie onderdelen: behandelingen in de salon, professionele producten in de shop en binnenkort opleidingen in de academy.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "narrow",
+                "text_color": "#C9BFB0"
+              }
+            },
+            "b_5": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "gap": 16,
+                "width": "fit-content",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "b_6": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Direct naar de webshop",
+                    "link": "shopify://collections/all",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#D6B587",
+                    "custom_button_text": "#111111",
+                    "custom_button_border": "#D6B587"
+                  }
+                },
+                "b_7": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Zakelijk bestellen",
+                    "link": "/pages/professionals",
+                    "style_class": "button-custom",
+                    "custom_button_background": "rgba(0,0,0,0)",
+                    "custom_button_text": "#D6B587",
+                    "custom_button_border": "#D6B587"
+                  }
+                }
+              },
+              "block_order": [
+                "b_6",
+                "b_7"
+              ]
+            }
           },
-          "blocks": {}
+          "block_order": [
+            "b_2",
+            "b_3",
+            "b_4",
+            "b_5"
+          ]
+        },
+        "b_8": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "gap": 24,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_9": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "background_color": "#F5EFE5"
+              },
+              "blocks": {
+                "b_10": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "landscape"
+                  }
+                },
+                "b_11": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Esmeralda Beauty</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#7F6032",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.75rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase"
+                  }
+                },
+                "b_12": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h4>SALON</h4>",
+                    "type_preset": "h4",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111"
+                  }
+                },
+                "b_13": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Professionele behandelingen, persoonlijke aandacht en vakmanschap.</p>",
+                    "type_preset": "paragraph",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#4A4236"
+                  }
+                },
+                "b_14": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Afspraak maken",
+                    "link": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#111111",
+                    "custom_button_text": "#F5EFE5",
+                    "custom_button_border": "#111111"
+                  }
+                }
+              },
+              "block_order": [
+                "b_10",
+                "b_11",
+                "b_12",
+                "b_13",
+                "b_14"
+              ]
+            },
+            "b_15": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "background_color": "#F5EFE5"
+              },
+              "blocks": {
+                "b_16": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "landscape"
+                  }
+                },
+                "b_17": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Esmeralda Beauty</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#7F6032",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.75rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase"
+                  }
+                },
+                "b_18": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h4>SHOP</h4>",
+                    "type_preset": "h4",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111"
+                  }
+                },
+                "b_19": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Zorgvuldig geselecteerde producten voor nagelprofessionals.</p>",
+                    "type_preset": "paragraph",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#4A4236"
+                  }
+                },
+                "b_20": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Online shoppen",
+                    "link": "shopify://collections/all",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#111111",
+                    "custom_button_text": "#F5EFE5",
+                    "custom_button_border": "#111111"
+                  }
+                }
+              },
+              "block_order": [
+                "b_16",
+                "b_17",
+                "b_18",
+                "b_19",
+                "b_20"
+              ]
+            },
+            "b_21": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 12,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "background_color": "#F5EFE5"
+              },
+              "blocks": {
+                "b_22": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "landscape"
+                  }
+                },
+                "b_23": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Esmeralda Beauty</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#7F6032",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.75rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase"
+                  }
+                },
+                "b_24": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Coming soon</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111",
+                    "font": "var(--font-subheading--family)",
+                    "font_size": "0.75rem",
+                    "letter_spacing": "loose",
+                    "case": "uppercase"
+                  }
+                },
+                "b_25": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h4>ACADEMY</h4>",
+                    "type_preset": "h4",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#111111"
+                  }
+                },
+                "b_26": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Kennis, techniek, persoonlijke groei en professionele opleidingen.</p>",
+                    "type_preset": "paragraph",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#4A4236"
+                  }
+                },
+                "b_27": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Houd me op de hoogte",
+                    "link": "/pages/academy",
+                    "style_class": "button-custom",
+                    "custom_button_background": "rgba(0,0,0,0)",
+                    "custom_button_text": "#111111",
+                    "custom_button_border": "#111111"
+                  }
+                }
+              },
+              "block_order": [
+                "b_22",
+                "b_23",
+                "b_24",
+                "b_25",
+                "b_26",
+                "b_27"
+              ]
+            }
+          },
+          "block_order": [
+            "b_9",
+            "b_15",
+            "b_21"
+          ]
         }
       },
       "block_order": [
-        "text_YLPk4p",
-        "button_H9gpTf"
+        "b_1",
+        "b_8"
       ],
-      "name": "t:names.hero",
       "settings": {
-        "media_type_1": "image",
-        "media_type_2": "image",
-        "stack_media_on_mobile": false,
-        "custom_mobile_media": false,
-        "media_type_1_mobile": "image",
-        "media_type_2_mobile": "image",
-        "open_in_new_tab": false,
         "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "space-between",
-        "vertical_alignment": "flex-end",
-        "align_baseline": true,
-        "horizontal_alignment_flex_direction_column": "center",
-        "vertical_alignment_flex_direction_column": "flex-end",
-        "gap": 24,
+        "gap": 64,
         "section_width": "page-width",
-        "section_height": "medium",
-        "section_height_custom": 50,
-        "background_color": "rgba(0,0,0,0)",
-        "toggle_overlay": true,
-        "overlay_color": "#12121266",
-        "overlay_style": "solid",
-        "gradient_direction": "to bottom",
-        "blurred_reflection": false,
-        "reflection_opacity": 75,
-        "padding-block-start": 100,
-        "padding-block-end": 72
+        "background_color": "#111111",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
       }
     },
-    "product_list_fa6P9H": {
+    "vertrouwen": {
+      "type": "section",
+      "blocks": {
+        "b_28": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "gap": 24,
+            "width": "fill",
+            "horizontal_alignment": "center",
+            "vertical_alignment": "center",
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_29": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Veilig betalen met iDEAL</p>",
+                "type_preset": "paragraph",
+                "width": "fill",
+                "alignment": "center",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_30": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Persoonlijk advies van Esmeralda</p>",
+                "type_preset": "paragraph",
+                "width": "fill",
+                "alignment": "center",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_31": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Afhalen op afspraak in Nieuwendijk</p>",
+                "type_preset": "paragraph",
+                "width": "fill",
+                "alignment": "center",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_32": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Professionele nagelproducten</p>",
+                "type_preset": "paragraph",
+                "width": "fill",
+                "alignment": "center",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_29",
+            "b_30",
+            "b_31",
+            "b_32"
+          ]
+        }
+      },
+      "block_order": [
+        "b_28"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "#EFE5D6",
+        "padding-block-start": 28,
+        "padding-block-end": 28,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "categorieen": {
+      "type": "collection-list",
+      "blocks": {
+        "group_Lg9LkF": {
+          "type": "group",
+          "name": "t:names.header",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "eyebrow": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Assortiment</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "text_bc98Wh": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<h2>Shop per categorie</h2>",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "padding-block-start": 0,
+                "padding-block-end": 16,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              }
+            }
+          },
+          "block_order": [
+            "eyebrow",
+            "text_bc98Wh"
+          ]
+        },
+        "static-collection-card": {
+          "type": "_collection-card",
+          "name": "t:names.collection_card",
+          "static": true,
+          "settings": {
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "placement": "below_image",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0
+          },
+          "blocks": {
+            "collection-card-image": {
+              "type": "_collection-card-image",
+              "name": "t:names.collection_card_image",
+              "static": true,
+              "settings": {
+                "image_ratio": "landscape"
+              }
+            },
+            "collection-title": {
+              "type": "collection-title",
+              "name": "t:names.collection_title",
+              "settings": {
+                "type_preset": "h4",
+                "font": "var(--font-body--family)",
+                "font_size": "",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "background": false,
+                "background_color": "#ffffff",
+                "padding-block-start": 4,
+                "padding-block-end": 4,
+                "padding-inline-start": 0,
+                "padding-inline-end": 8
+              }
+            }
+          },
+          "block_order": [
+            "collection-title"
+          ]
+        }
+      },
+      "block_order": [
+        "group_Lg9LkF"
+      ],
+      "settings": {
+        "collection_list": [
+          "gelpolish",
+          "biab",
+          "gelpotjes",
+          "base-primer-top",
+          "nail-art",
+          "penselen",
+          "apparatuur",
+          "materialen"
+        ],
+        "layout_type": "grid",
+        "carousel_on_mobile": false,
+        "columns": 4,
+        "mobile_columns": "2",
+        "columns_gap": 24,
+        "rows_gap": 32,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "gap": 12,
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "max_collections": 8,
+        "background_color": "#F5EFE5"
+      }
+    },
+    "uitgelicht": {
       "type": "product-list",
       "blocks": {
         "static-header": {
@@ -126,48 +691,44 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "product_list_text_YFtzcL": {
+            "product_list_text": {
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
                 "text": "<h3>{{ closest.collection.title }}</h3>",
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h4",
+                "type_preset": "rte",
                 "font": "var(--font-body--family)",
+                "font_size": "",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
-              },
-              "blocks": {}
+              }
             },
-            "product_list_button_MWeP9V": {
+            "product_list_button": {
               "type": "_product-list-button",
               "name": "t:names.product_list_button",
               "settings": {
-                "label": "View all",
+                "label": "t:text_defaults.view_all_button_label",
                 "open_in_new_tab": false,
-                "style_class": "link",
+                "style_class": "button-unstyled",
                 "width": "fit-content",
                 "custom_width": 100,
                 "width_mobile": "fit-content",
                 "custom_width_mobile": 100
-              },
-              "blocks": {}
+              }
             }
           },
           "block_order": [
-            "product_list_text_YFtzcL",
-            "product_list_button_MWeP9V"
+            "product_list_text",
+            "product_list_button"
           ]
         },
         "static-product-card": {
@@ -186,7 +747,7 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "product_card_gallery_677WP3": {
+            "product-card-gallery": {
               "type": "_product-card-gallery",
               "name": "t:names.product_card_media",
               "settings": {
@@ -199,17 +760,16 @@
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
-              },
-              "blocks": {}
+              }
             },
-            "product_title_YXxMTj": {
+            "product_title": {
               "type": "product-title",
               "name": "t:names.product_title",
               "settings": {
-                "width": "100%",
+                "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
-                "type_preset": "rte",
+                "type_preset": "paragraph",
                 "font": "var(--font-body--family)",
                 "font_size": "1rem",
                 "line_height": "normal",
@@ -223,10 +783,9 @@
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
-              },
-              "blocks": {}
+              }
             },
-            "price_JQzVV4": {
+            "price": {
               "type": "price",
               "name": "t:names.product_price",
               "settings": {
@@ -245,41 +804,1279 @@
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
-              },
-              "blocks": {}
+              }
             }
           },
           "block_order": [
-            "product_card_gallery_677WP3",
-            "product_title_YXxMTj",
-            "price_JQzVV4"
+            "product-card-gallery",
+            "product_title",
+            "price"
           ]
         }
       },
-      "name": "t:names.product_list",
+      "block_order": [],
       "settings": {
-        "collection": "all",
+        "collection": "nieuw",
+        "max_products": 4,
         "layout_type": "grid",
         "carousel_on_mobile": false,
-        "max_products": 8,
         "columns": 4,
         "mobile_columns": "2",
-        "mobile_card_size": "60cqw",
         "columns_gap": 8,
         "rows_gap": 24,
         "icons_style": "arrow",
         "icons_shape": "none",
         "section_width": "page-width",
-        "horizontal_alignment": "flex-start",
         "gap": 28,
-        "background_color": "{{ settings.color_palette.background }}",
-        "padding-block-start": 48,
-        "padding-block-end": 48
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "background_color": "#F5EFE5"
+      }
+    },
+    "professionals": {
+      "type": "section",
+      "blocks": {
+        "b_33": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 24,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_34": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Voor professionals</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#D6B587",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_35": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Nagelstylist? <em>Shop zakelijk.</em></h2>",
+                "type_preset": "h2",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#F5EFE5"
+              }
+            },
+            "b_36": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Vraag een zakelijk account aan en bestel het professionele assortiment met stylistenprijzen.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#C9BFB0"
+              }
+            },
+            "b_37": {
+              "type": "button",
+              "settings": {
+                "label": "Zakelijk account aanvragen",
+                "link": "/pages/professionals",
+                "style_class": "button-custom",
+                "custom_button_background": "#D6B587",
+                "custom_button_text": "#111111",
+                "custom_button_border": "#D6B587"
+              }
+            }
+          },
+          "block_order": [
+            "b_34",
+            "b_35",
+            "b_36",
+            "b_37"
+          ]
+        },
+        "b_38": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 0,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_39": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "gap": 24,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_width": 1,
+                "border_color": "#2B2621"
+              },
+              "blocks": {
+                "b_40": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>01</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#D6B587",
+                    "font": "var(--font-heading--family)",
+                    "font_size": "2rem"
+                  }
+                },
+                "b_41": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "gap": 4,
+                    "width": "fill",
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "b_42": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h5>Zakelijke prijzen</h5>",
+                        "type_preset": "h5",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "max_width": "normal",
+                        "text_color": "#F5EFE5"
+                      }
+                    },
+                    "b_43": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Zichtbaar zodra Esmeralda je account heeft goedgekeurd.</p>",
+                        "type_preset": "paragraph",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "max_width": "normal",
+                        "text_color": "#C9BFB0"
+                      }
+                    }
+                  },
+                  "block_order": [
+                    "b_42",
+                    "b_43"
+                  ]
+                }
+              },
+              "block_order": [
+                "b_40",
+                "b_41"
+              ]
+            },
+            "b_44": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "gap": 24,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_width": 1,
+                "border_color": "#2B2621"
+              },
+              "blocks": {
+                "b_45": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>02</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#D6B587",
+                    "font": "var(--font-heading--family)",
+                    "font_size": "2rem"
+                  }
+                },
+                "b_46": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "gap": 4,
+                    "width": "fill",
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "b_47": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h5>Snel opnieuw bestellen</h5>",
+                        "type_preset": "h5",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "max_width": "normal",
+                        "text_color": "#F5EFE5"
+                      }
+                    },
+                    "b_48": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Je bestelgeschiedenis staat klaar in je account.</p>",
+                        "type_preset": "paragraph",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "max_width": "normal",
+                        "text_color": "#C9BFB0"
+                      }
+                    }
+                  },
+                  "block_order": [
+                    "b_47",
+                    "b_48"
+                  ]
+                }
+              },
+              "block_order": [
+                "b_45",
+                "b_46"
+              ]
+            },
+            "b_49": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "gap": 24,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 20,
+                "padding-block-end": 20,
+                "padding-inline-start": 20,
+                "padding-inline-end": 20,
+                "border": "solid",
+                "border_width": 1,
+                "border_color": "#2B2621"
+              },
+              "blocks": {
+                "b_50": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>03</p>",
+                    "type_preset": "custom",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#D6B587",
+                    "font": "var(--font-heading--family)",
+                    "font_size": "2rem"
+                  }
+                },
+                "b_51": {
+                  "type": "group",
+                  "settings": {
+                    "content_direction": "column",
+                    "gap": 4,
+                    "width": "fill",
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {
+                    "b_52": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h5>Persoonlijk contact</h5>",
+                        "type_preset": "h5",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "max_width": "normal",
+                        "text_color": "#F5EFE5"
+                      }
+                    },
+                    "b_53": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Advies van Esmeralda zelf bij je productkeuze.</p>",
+                        "type_preset": "paragraph",
+                        "width": "fit-content",
+                        "alignment": "left",
+                        "max_width": "normal",
+                        "text_color": "#C9BFB0"
+                      }
+                    }
+                  },
+                  "block_order": [
+                    "b_52",
+                    "b_53"
+                  ]
+                }
+              },
+              "block_order": [
+                "b_50",
+                "b_51"
+              ]
+            }
+          },
+          "block_order": [
+            "b_39",
+            "b_44",
+            "b_49"
+          ]
+        }
+      },
+      "block_order": [
+        "b_33",
+        "b_38"
+      ],
+      "settings": {
+        "content_direction": "row",
+        "gap": 64,
+        "section_width": "page-width",
+        "background_color": "#111111",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "over": {
+      "type": "section",
+      "blocks": {
+        "b_54": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_55": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait"
+              }
+            }
+          },
+          "block_order": [
+            "b_55"
+          ]
+        },
+        "b_56": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 20,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_57": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Over Esmeralda</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_58": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Hallo, ik ben Esmeralda</h2>",
+                "type_preset": "h2",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_59": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Ik ben Esmeralda, de oprichtster van Esmeralda Beauty, gepassioneerd nagelstyliste, echtgenote van Roeland, trotse mama en bonusmama van zeven dochters.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236"
+              }
+            },
+            "b_60": {
+              "type": "text",
+              "settings": {
+                "text": "<p>In 2022 begon ik mijn eigen salon in Nieuwendijk. Wat begon vanuit mijn liefde voor nagelstyling, groeide uit tot een grotere droom.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236"
+              }
+            },
+            "b_61": {
+              "type": "text",
+              "settings": {
+                "text": "<h4>Door een nagelstyliste, voor nagelstylisten</h4>",
+                "type_preset": "h4",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_62": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Ik begrijp de uitdagingen van het vak, omdat ik zelf dagelijks achter de nageltafel zit. Van productselectie tot het zorgvuldig inpakken van iedere bestelling: persoonlijke aandacht staat centraal.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236"
+              }
+            },
+            "b_63": {
+              "type": "button",
+              "settings": {
+                "label": "Lees mijn hele verhaal",
+                "link": "/pages/over-esmeralda",
+                "style_class": "button-custom",
+                "custom_button_background": "rgba(0,0,0,0)",
+                "custom_button_text": "#111111",
+                "custom_button_border": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_57",
+            "b_58",
+            "b_59",
+            "b_60",
+            "b_61",
+            "b_62",
+            "b_63"
+          ]
+        }
+      },
+      "block_order": [
+        "b_54",
+        "b_56"
+      ],
+      "settings": {
+        "content_direction": "row",
+        "gap": 64,
+        "section_width": "page-width",
+        "background_color": "#EFE5D6",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "nagelwerk": {
+      "type": "section",
+      "blocks": {
+        "b_64": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 12,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_65": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Uit de salon</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_66": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Mijn nagelwerk</h2>",
+                "type_preset": "h2",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_65",
+            "b_66"
+          ]
+        },
+        "b_67": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_68": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill"
+              }
+            },
+            "b_69": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill"
+              }
+            },
+            "b_70": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill"
+              }
+            },
+            "b_71": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill"
+              }
+            }
+          },
+          "block_order": [
+            "b_68",
+            "b_69",
+            "b_70",
+            "b_71"
+          ]
+        },
+        "b_72": {
+          "type": "button",
+          "settings": {
+            "label": "Meer werk op Instagram",
+            "link": "https://www.instagram.com/esmeraldabeauty.nl",
+            "style_class": "button-custom",
+            "custom_button_background": "rgba(0,0,0,0)",
+            "custom_button_text": "#111111",
+            "custom_button_border": "#111111"
+          }
+        }
+      },
+      "block_order": [
+        "b_64",
+        "b_67",
+        "b_72"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "#F5EFE5",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "merken": {
+      "type": "section",
+      "blocks": {
+        "b_73": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_74": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Onze merken</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#D6B587",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_75": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Merken waar Esmeralda voor staat</h2>",
+                "type_preset": "h2",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#F5EFE5"
+              }
+            },
+            "b_76": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Elk merk krijgt zijn eigen plek in de shop, met een eigen pagina en assortiment.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#C9BFB0"
+              }
+            }
+          },
+          "block_order": [
+            "b_74",
+            "b_75",
+            "b_76"
+          ]
+        },
+        "b_77": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "gap": 24,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_78": {
+              "type": "group",
+              "settings": {
+                "content_direction": "column",
+                "gap": 16,
+                "width": "fill",
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "flex-start",
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "flex-start",
+                "padding-block-start": 24,
+                "padding-block-end": 24,
+                "padding-inline-start": 24,
+                "padding-inline-end": 24,
+                "background_color": "#1A1815",
+                "border": "solid",
+                "border_width": 1,
+                "border_color": "#2B2621",
+                "link": "shopify://collections/by-donja"
+              },
+              "blocks": {
+                "b_79": {
+                  "type": "image",
+                  "settings": {
+                    "image_ratio": "landscape"
+                  }
+                },
+                "b_80": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h4>By Donja</h4>",
+                    "type_preset": "h4",
+                    "width": "fit-content",
+                    "alignment": "left",
+                    "max_width": "normal",
+                    "text_color": "#F5EFE5"
+                  }
+                }
+              },
+              "block_order": [
+                "b_79",
+                "b_80"
+              ]
+            }
+          },
+          "block_order": [
+            "b_78"
+          ]
+        }
+      },
+      "block_order": [
+        "b_73",
+        "b_77"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "#111111",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "academy": {
+      "type": "section",
+      "blocks": {
+        "b_81": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Esmeralda Beauty Academy</p>",
+            "type_preset": "custom",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "normal",
+            "text_color": "#111111",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "letter_spacing": "loose",
+            "case": "uppercase"
+          }
+        },
+        "b_82": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Opleidingen en trainingen komen eraan</h2>",
+            "type_preset": "h2",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "normal",
+            "text_color": "#111111"
+          }
+        },
+        "b_83": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Binnenkort kun je je hier online inschrijven en betalen. Laat je e-mailadres achter en ontvang als eerste bericht.</p>",
+            "type_preset": "paragraph",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "narrow",
+            "text_color": "#111111"
+          }
+        },
+        "b_84": {
+          "type": "email-signup",
+          "settings": {
+            "width": "custom",
+            "custom_width": 50,
+            "label": "Houd me op de hoogte",
+            "display_type": "text",
+            "style_class": "button-custom",
+            "custom_button_background": "#111111",
+            "custom_button_text": "#F5EFE5",
+            "custom_button_border": "#111111",
+            "integrated_button": false
+          }
+        }
+      },
+      "block_order": [
+        "b_81",
+        "b_82",
+        "b_83",
+        "b_84"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 20,
+        "section_width": "page-width",
+        "background_color": "#C89D98",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "cadeaubon_nieuwsbrief": {
+      "type": "section",
+      "blocks": {
+        "b_85": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 40,
+            "padding-block-end": 40,
+            "padding-inline-start": 40,
+            "padding-inline-end": 40,
+            "background_color": "#EFE5D6"
+          },
+          "blocks": {
+            "b_86": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Cadeaubonnen</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_87": {
+              "type": "text",
+              "settings": {
+                "text": "<h3>Geef een moment van luxe</h3>",
+                "type_preset": "h3",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_88": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Een cadeaubon van Esmeralda Beauty, direct per e-mail te versturen.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236"
+              }
+            },
+            "b_89": {
+              "type": "button",
+              "settings": {
+                "label": "Cadeaubon kopen",
+                "link": "shopify://collections/cadeaubonnen",
+                "style_class": "button-custom",
+                "custom_button_background": "#111111",
+                "custom_button_text": "#F5EFE5",
+                "custom_button_border": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_86",
+            "b_87",
+            "b_88",
+            "b_89"
+          ]
+        },
+        "b_90": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 40,
+            "padding-block-end": 40,
+            "padding-inline-start": 40,
+            "padding-inline-end": 40,
+            "background_color": "#EFE5D6"
+          },
+          "blocks": {
+            "b_91": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Nieuwsbrief</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_92": {
+              "type": "text",
+              "settings": {
+                "text": "<h3>Als eerste op de hoogte</h3>",
+                "type_preset": "h3",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_93": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Nieuwe producten en collecties rechtstreeks in je mailbox.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236"
+              }
+            },
+            "b_94": {
+              "type": "email-signup",
+              "settings": {
+                "width": "fill",
+                "label": "Aanmelden",
+                "display_type": "text",
+                "style_class": "button-custom",
+                "custom_button_background": "#111111",
+                "custom_button_text": "#F5EFE5",
+                "custom_button_border": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_91",
+            "b_92",
+            "b_93",
+            "b_94"
+          ]
+        }
+      },
+      "block_order": [
+        "b_85",
+        "b_90"
+      ],
+      "settings": {
+        "content_direction": "row",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "#F5EFE5",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "faq": {
+      "type": "section",
+      "blocks": {
+        "b_95": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_96": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Klantenservice</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_97": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Veelgestelde vragen</h2>",
+                "type_preset": "h2",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            },
+            "b_98": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Staat je vraag er niet bij? Esmeralda helpt je graag persoonlijk.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#4A4236"
+              }
+            },
+            "b_99": {
+              "type": "button",
+              "settings": {
+                "label": "Neem contact op",
+                "link": "shopify://pages/contact",
+                "style_class": "button-custom",
+                "custom_button_background": "#111111",
+                "custom_button_text": "#F5EFE5",
+                "custom_button_border": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_96",
+            "b_97",
+            "b_98",
+            "b_99"
+          ]
+        },
+        "b_100": {
+          "type": "accordion",
+          "settings": {
+            "icon": "plus",
+            "dividers": true,
+            "type_preset": "h5"
+          },
+          "blocks": {
+            "b_101": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Hoe snel wordt mijn bestelling verzonden?"
+              },
+              "blocks": {
+                "b_102": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Esmeralda verzendt elke bestelling zelf. Je ontvangt een bevestiging en een track &amp; trace-code per e-mail.</p>",
+                    "type_preset": "rte",
+                    "width": "100%",
+                    "alignment": "left",
+                    "max_width": "normal"
+                  }
+                }
+              },
+              "block_order": [
+                "b_102"
+              ]
+            },
+            "b_103": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Kan ik mijn bestelling afhalen?"
+              },
+              "blocks": {
+                "b_104": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Ja, afhalen kan op afspraak in de salon. Kies bij het afrekenen voor afhalen en plan een moment in.</p>",
+                    "type_preset": "rte",
+                    "width": "100%",
+                    "alignment": "left",
+                    "max_width": "normal"
+                  }
+                }
+              },
+              "block_order": [
+                "b_104"
+              ]
+            },
+            "b_105": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Kan ik mijn bestelling retourneren?"
+              },
+              "blocks": {
+                "b_106": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Je hebt 14 dagen bedenktijd volgens de wettelijke regels.</p>",
+                    "type_preset": "rte",
+                    "width": "100%",
+                    "alignment": "left",
+                    "max_width": "normal"
+                  }
+                }
+              },
+              "block_order": [
+                "b_106"
+              ]
+            },
+            "b_107": {
+              "type": "_accordion-row",
+              "settings": {
+                "heading": "Ik ben nagelstylist, kan ik zakelijk bestellen?"
+              },
+              "blocks": {
+                "b_108": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Ja. Vraag een zakelijk account aan; na goedkeuring zie je de professionele prijzen.</p>",
+                    "type_preset": "rte",
+                    "width": "100%",
+                    "alignment": "left",
+                    "max_width": "normal"
+                  }
+                }
+              },
+              "block_order": [
+                "b_108"
+              ]
+            }
+          },
+          "block_order": [
+            "b_101",
+            "b_103",
+            "b_105",
+            "b_107"
+          ]
+        }
+      },
+      "block_order": [
+        "b_95",
+        "b_100"
+      ],
+      "settings": {
+        "content_direction": "row",
+        "gap": 64,
+        "section_width": "page-width",
+        "background_color": "#F5EFE5",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
       }
     }
   },
   "order": [
-    "hero_jVaWmY",
-    "product_list_fa6P9H"
+    "opening",
+    "vertrouwen",
+    "categorieen",
+    "uitgelicht",
+    "professionals",
+    "over",
+    "nagelwerk",
+    "merken",
+    "academy",
+    "cadeaubon_nieuwsbrief",
+    "faq"
   ]
 }
