@@ -30,3 +30,19 @@
 .search-action--text .header-actions__action {
   letter-spacing: 0.14em;
 }
+
+/* Header: uitklapmenu "Meer" in dezelfde stijl als de categoriebalk (anders 20 px en links uitgelijnd) */
+.overflow-menu::part(overflow) {
+  background: #111111;
+}
+
+/* De items zitten in een slot: de lettergrootte moet op het item zelf staan, niet op het schaduwdeel */
+.menu-list__list-item[slot='overflow'] .menu-list__link {
+  font-size: 0.8125rem !important;
+}
+
+.overflow-menu::part(overflow-list) {
+  grid-template-columns: 1fr !important;
+  justify-items: center !important;
+  row-gap: 0.25rem;
+}
