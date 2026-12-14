@@ -35,9 +35,7 @@
         </div>
       </div>
     {%- endif -%}
-    {% if product.available and settings.quick_add or settings.mobile_quick_add %}
-      {% render 'quick-add', product: product, section_id: section.id %}
-    {% endif %}
+    {%- comment -%} EB: de snelle toevoegknop staat nu onder de prijs, zie _product-card.liquid. {%- endcomment -%}
   {% endunless %}
 {% endcapture %}
 

@@ -10,6 +10,12 @@
 
 {% capture children %}
   {% content_for 'blocks', closest.product: product %}
+  {%- comment -%} EB: knop "In winkelwagen" onder de prijs (ontwerp), in plaats van over de foto. {%- endcomment -%}
+  {%- if product != blank and product.available and settings.quick_add or product != blank and product.available and settings.mobile_quick_add -%}
+    <div class="eb-card-add">
+      {% render 'quick-add', product: product, section_id: section.id %}
+    </div>
+  {%- endif -%}
 {% endcapture %}
 
 {% render 'product-card', children: children, product: product, product_view_context: product_view_context %}

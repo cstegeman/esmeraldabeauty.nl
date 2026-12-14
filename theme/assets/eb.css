@@ -58,37 +58,65 @@
   color: #ffffff;
 }
 
-/* Productkaart: knop "In winkelwagen" altijd zichtbaar als zwarte balk onderaan de foto (desktop) */
-@media screen and (min-width: 750px) {
-  product-card button.quick-add__button {
-    inset-inline: 0;
-    inset-block-end: 0;
-    width: auto;
-    max-inline-size: none;
-    height: 3rem;
-    justify-content: center;
-    gap: 0.5rem;
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    background: #111111;
-    color: #f5efe5;
-    opacity: 1;
-    backdrop-filter: none;
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-  }
+/* Productkaart: knop "In winkelwagen" onder de prijs (desktop en mobiel); zichtbaarheid volgt de themainstelling voor snel toevoegen */
+.eb-card-add {
+  margin-block-start: 0.5rem;
+}
 
-  product-card button.quick-add__button:is(:hover, :focus-visible) {
-    width: auto;
-    padding-inline-end: 0;
-    scale: 1;
-    background: #2b2621;
-  }
+.eb-card-add .quick-add {
+  position: static;
+  inset: auto;
+}
 
-  product-card button.quick-add__button:disabled {
-    opacity: 0.6;
+.eb-card-add .quick-add__product-form-component,
+.eb-card-add .quick-add .shopify-product-form {
+  width: 100%;
+}
+
+.eb-card-add .quick-add .shopify-product-form {
+  justify-content: stretch;
+}
+
+.eb-card-add .quick-add .shopify-product-form > * {
+  flex: 1;
+}
+
+product-card .eb-card-add button.quick-add__button {
+  position: static;
+  inset: auto;
+  width: 100%;
+  max-inline-size: none;
+  height: 3rem;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #111111;
+  color: #f5efe5;
+  opacity: 1;
+  backdrop-filter: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+product-card .eb-card-add button.quick-add__button:is(:hover, :focus-visible) {
+  width: 100%;
+  padding-inline-end: 0;
+  scale: 1;
+  background: #2b2621;
+}
+
+product-card .eb-card-add button.quick-add__button:disabled {
+  opacity: 0.6;
+}
+
+@media screen and (max-width: 749px) {
+  product-card .eb-card-add button.quick-add__button {
+    height: 2.75rem;
+    letter-spacing: 0.12em;
+    font-size: 0.6875rem;
   }
 }
