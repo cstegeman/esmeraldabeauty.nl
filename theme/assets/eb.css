@@ -118,5 +118,11 @@ product-card .eb-card-add button.quick-add__button:disabled {
     height: 2.75rem;
     letter-spacing: 0.12em;
     font-size: 0.6875rem;
+    justify-content: center;
+    text-align: center;
+  }
+
+  product-card .eb-card-add button.quick-add__button > .add-to-cart-icon {
+    display: none;
   }
 }
