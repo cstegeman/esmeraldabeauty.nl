@@ -9,408 +9,53 @@
  */{
   "sections": {
     "opening": {
-      "type": "section",
+      "type": "eb-units",
       "blocks": {
-        "b_1": {
-          "type": "group",
+        "salon": {
+          "type": "unit",
           "settings": {
-            "content_direction": "column",
-            "gap": 24,
-            "width": "fill",
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "flex-start",
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "b_2": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Esmeralda Beauty</p>",
-                "type_preset": "custom",
-                "width": "fit-content",
-                "alignment": "left",
-                "max_width": "normal",
-                "text_color": "#D6B587",
-                "font": "var(--font-subheading--family)",
-                "font_size": "0.75rem",
-                "letter_spacing": "loose",
-                "case": "uppercase"
-              }
-            },
-            "b_3": {
-              "type": "text",
-              "settings": {
-                "text": "<h1>Beauty met passie, <em>expertise</em> en excellentie.</h1>",
-                "type_preset": "h1",
-                "width": "fit-content",
-                "alignment": "left",
-                "max_width": "narrow",
-                "text_color": "#F5EFE5"
-              }
-            },
-            "b_4": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Eén naam, drie onderdelen: behandelingen in de salon, professionele producten in de shop en binnenkort opleidingen in de academy.</p>",
-                "type_preset": "paragraph",
-                "width": "fit-content",
-                "alignment": "left",
-                "max_width": "narrow",
-                "text_color": "#C9BFB0"
-              }
-            },
-            "b_5": {
-              "type": "group",
-              "settings": {
-                "content_direction": "row",
-                "gap": 16,
-                "width": "fit-content",
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "flex-start",
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "flex-start",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "b_6": {
-                  "type": "button",
-                  "settings": {
-                    "label": "Direct naar de webshop",
-                    "link": "shopify://collections/all",
-                    "style_class": "button-custom",
-                    "custom_button_background": "#D6B587",
-                    "custom_button_text": "#111111",
-                    "custom_button_border": "#D6B587"
-                  }
-                },
-                "b_7": {
-                  "type": "button",
-                  "settings": {
-                    "label": "Zakelijk bestellen",
-                    "link": "/pages/professionals",
-                    "style_class": "button-custom",
-                    "custom_button_background": "rgba(0,0,0,0)",
-                    "custom_button_text": "#D6B587",
-                    "custom_button_border": "#D6B587"
-                  }
-                }
-              },
-              "block_order": [
-                "b_6",
-                "b_7"
-              ]
-            }
-          },
-          "block_order": [
-            "b_2",
-            "b_3",
-            "b_4",
-            "b_5"
-          ]
+            "eyebrow": "Esmeralda Beauty",
+            "title": "Salon",
+            "label": "",
+            "text": "Professionele behandelingen, persoonlijke aandacht en vakmanschap.",
+            "button_label": "Afspraak maken",
+            "link": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
+            "button_style": "dark"
+          }
         },
-        "b_8": {
-          "type": "group",
+        "shop": {
+          "type": "unit",
           "settings": {
-            "content_direction": "row",
-            "gap": 24,
-            "width": "fill",
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "flex-start",
-            "horizontal_alignment_flex_direction_column": "flex-start",
-            "vertical_alignment_flex_direction_column": "flex-start",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "b_9": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "gap": 12,
-                "width": "fill",
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "flex-start",
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "flex-start",
-                "padding-block-start": 20,
-                "padding-block-end": 20,
-                "padding-inline-start": 20,
-                "padding-inline-end": 20,
-                "background_color": "#F5EFE5"
-              },
-              "blocks": {
-                "b_10": {
-                  "type": "image",
-                  "settings": {
-                    "image_ratio": "landscape"
-                  }
-                },
-                "b_11": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Esmeralda Beauty</p>",
-                    "type_preset": "custom",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#7F6032",
-                    "font": "var(--font-subheading--family)",
-                    "font_size": "0.75rem",
-                    "letter_spacing": "loose",
-                    "case": "uppercase"
-                  }
-                },
-                "b_12": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h4>SALON</h4>",
-                    "type_preset": "h4",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#111111"
-                  }
-                },
-                "b_13": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Professionele behandelingen, persoonlijke aandacht en vakmanschap.</p>",
-                    "type_preset": "paragraph",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#4A4236"
-                  }
-                },
-                "b_14": {
-                  "type": "button",
-                  "settings": {
-                    "label": "Afspraak maken",
-                    "link": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
-                    "style_class": "button-custom",
-                    "custom_button_background": "#111111",
-                    "custom_button_text": "#F5EFE5",
-                    "custom_button_border": "#111111"
-                  }
-                }
-              },
-              "block_order": [
-                "b_10",
-                "b_11",
-                "b_12",
-                "b_13",
-                "b_14"
-              ]
-            },
-            "b_15": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "gap": 12,
-                "width": "fill",
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "flex-start",
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "flex-start",
-                "padding-block-start": 20,
-                "padding-block-end": 20,
-                "padding-inline-start": 20,
-                "padding-inline-end": 20,
-                "background_color": "#F5EFE5"
-              },
-              "blocks": {
-                "b_16": {
-                  "type": "image",
-                  "settings": {
-                    "image_ratio": "landscape"
-                  }
-                },
-                "b_17": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Esmeralda Beauty</p>",
-                    "type_preset": "custom",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#7F6032",
-                    "font": "var(--font-subheading--family)",
-                    "font_size": "0.75rem",
-                    "letter_spacing": "loose",
-                    "case": "uppercase"
-                  }
-                },
-                "b_18": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h4>SHOP</h4>",
-                    "type_preset": "h4",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#111111"
-                  }
-                },
-                "b_19": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Zorgvuldig geselecteerde producten voor nagelprofessionals.</p>",
-                    "type_preset": "paragraph",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#4A4236"
-                  }
-                },
-                "b_20": {
-                  "type": "button",
-                  "settings": {
-                    "label": "Online shoppen",
-                    "link": "shopify://collections/all",
-                    "style_class": "button-custom",
-                    "custom_button_background": "#111111",
-                    "custom_button_text": "#F5EFE5",
-                    "custom_button_border": "#111111"
-                  }
-                }
-              },
-              "block_order": [
-                "b_16",
-                "b_17",
-                "b_18",
-                "b_19",
-                "b_20"
-              ]
-            },
-            "b_21": {
-              "type": "group",
-              "settings": {
-                "content_direction": "column",
-                "gap": 12,
-                "width": "fill",
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "flex-start",
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "flex-start",
-                "padding-block-start": 20,
-                "padding-block-end": 20,
-                "padding-inline-start": 20,
-                "padding-inline-end": 20,
-                "background_color": "#F5EFE5"
-              },
-              "blocks": {
-                "b_22": {
-                  "type": "image",
-                  "settings": {
-                    "image_ratio": "landscape"
-                  }
-                },
-                "b_23": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Esmeralda Beauty</p>",
-                    "type_preset": "custom",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#7F6032",
-                    "font": "var(--font-subheading--family)",
-                    "font_size": "0.75rem",
-                    "letter_spacing": "loose",
-                    "case": "uppercase"
-                  }
-                },
-                "b_24": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Coming soon</p>",
-                    "type_preset": "custom",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#111111",
-                    "font": "var(--font-subheading--family)",
-                    "font_size": "0.75rem",
-                    "letter_spacing": "loose",
-                    "case": "uppercase"
-                  }
-                },
-                "b_25": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<h4>ACADEMY</h4>",
-                    "type_preset": "h4",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#111111"
-                  }
-                },
-                "b_26": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Kennis, techniek, persoonlijke groei en professionele opleidingen.</p>",
-                    "type_preset": "paragraph",
-                    "width": "fit-content",
-                    "alignment": "left",
-                    "max_width": "normal",
-                    "text_color": "#4A4236"
-                  }
-                },
-                "b_27": {
-                  "type": "button",
-                  "settings": {
-                    "label": "Houd me op de hoogte",
-                    "link": "/pages/academy",
-                    "style_class": "button-custom",
-                    "custom_button_background": "rgba(0,0,0,0)",
-                    "custom_button_text": "#111111",
-                    "custom_button_border": "#111111"
-                  }
-                }
-              },
-              "block_order": [
-                "b_22",
-                "b_23",
-                "b_24",
-                "b_25",
-                "b_26",
-                "b_27"
-              ]
-            }
-          },
-          "block_order": [
-            "b_9",
-            "b_15",
-            "b_21"
-          ]
+            "eyebrow": "Esmeralda Beauty",
+            "title": "Shop",
+            "label": "",
+            "text": "Zorgvuldig geselecteerde producten voor nagelprofessionals.",
+            "button_label": "Online shoppen",
+            "link": "shopify://collections/all",
+            "button_style": "dark"
+          }
+        },
+        "academy": {
+          "type": "unit",
+          "settings": {
+            "eyebrow": "Esmeralda Beauty",
+            "title": "Academy",
+            "label": "Coming soon",
+            "text": "Kennis, techniek, persoonlijke groei en professionele opleidingen.",
+            "button_label": "Houd me op de hoogte",
+            "link": "shopify://pages/academy",
+            "button_style": "outline"
+          }
         }
       },
       "block_order": [
-        "b_1",
-        "b_8"
+        "salon",
+        "shop",
+        "academy"
       ],
       "settings": {
-        "content_direction": "column",
-        "gap": 64,
-        "section_width": "page-width",
-        "background_color": "#111111",
-        "padding-block-start": 96,
-        "padding-block-end": 96,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "flex-start",
-        "horizontal_alignment": "flex-start",
-        "section_height": ""
+        "button_1_link": "shopify://collections/all",
+        "button_2_link": "shopify://pages/professionals"
       }
     },
     "vertrouwen": {

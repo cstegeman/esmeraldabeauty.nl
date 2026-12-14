@@ -1,0 +1,759 @@
+{% comment %}
+  Section contract.
+  Opening van de homepage op zwart: links kop, tekst en twee knoppen, rechts een portret met boog en een verschoven gouden kader.
+  Daaronder gouden verbindingslijnen naar drie (of meer) crème kaarten: Salon, Shop, Academy.
+  De lijnen verdwijnen onder 1000 px; op mobiel worden de kaarten compacte rijen (foto links, tekst rechts).
+  @example
+  Kop "Beauty met passie, <em>expertise</em> en excellentie.", portret, drie blokken "Onderdeel".
+{% endcomment %}
+
+{%- liquid
+  assign unit_count = section.blocks.size
+  if unit_count < 1
+    assign unit_count = 1
+  endif
+-%}
+
+<div
+  class="eb-units"
+  style="
+    --eb-units-bg: {{ section.settings.background_color }};
+    --eb-units-text: {{ section.settings.text_color }};
+    --eb-units-accent: {{ section.settings.accent_color }};
+    --eb-units-card-bg: {{ section.settings.card_background }};
+    --eb-units-card-text: {{ section.settings.card_text_color }};
+    --eb-units-n: {{ unit_count }};
+    --eb-units-pt: {{ section.settings.padding_top }}px;
+    --eb-units-pb: {{ section.settings.padding_bottom }}px;
+  "
+>
+  <div class="eb-units__inner">
+    <div class="eb-units__intro">
+      <div class="eb-units__copy">
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="eb-units__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h1 class="eb-units__heading">{{ section.settings.heading }}</h1>
+        {%- endif -%}
+        {%- if section.settings.text != blank -%}
+          <p class="eb-units__text">{{ section.settings.text | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.button_1_label != blank or section.settings.button_2_label != blank -%}
+          <div class="eb-units__buttons">
+            {%- if section.settings.button_1_label != blank and section.settings.button_1_link != blank -%}
+              <a class="eb-units__button eb-units__button--solid" href="{{ section.settings.button_1_link }}">
+                {{- section.settings.button_1_label | escape -}}
+              </a>
+            {%- endif -%}
+            {%- if section.settings.button_2_label != blank and section.settings.button_2_link != blank -%}
+              <a class="eb-units__button eb-units__button--outline" href="{{ section.settings.button_2_link }}">
+                {{- section.settings.button_2_label | escape -}}
+              </a>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      </div>
+
+      <div class="eb-units__portrait">
+        <span class="eb-units__frame" aria-hidden="true"></span>
+        {%- if section.settings.portrait != blank -%}
+          {{
+            section.settings.portrait
+            | image_url: width: 880
+            | image_tag:
+              class: 'eb-units__portrait-image',
+              widths: '440, 660, 880',
+              sizes: '(min-width: 1000px) 440px, 90vw',
+              loading: 'eager',
+              alt: section.settings.portrait.alt
+          }}
+        {%- else -%}
+          <div class="eb-units__portrait-image eb-units__portrait-image--placeholder">
+            {{ 'hero-apparel-1' | placeholder_svg_tag }}
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+
+    {%- if section.blocks.size > 0 -%}
+      {%- if section.settings.show_lines -%}
+        <div class="eb-units__lines" aria-hidden="true">
+          <span class="eb-units__line-stem"></span>
+          <span class="eb-units__line-bar"></span>
+          <span class="eb-units__line-drops">
+            {%- for block in section.blocks -%}
+              <span></span>
+            {%- endfor -%}
+          </span>
+        </div>
+      {%- endif -%}
+
+      <div class="eb-units__cards">
+        {%- for block in section.blocks -%}
+          <article class="eb-units__card" {{ block.shopify_attributes }}>
+            <div class="eb-units__card-media">
+              {%- if block.settings.image != blank -%}
+                {{
+                  block.settings.image
+                  | image_url: width: 800
+                  | image_tag:
+                    class: 'eb-units__card-image',
+                    widths: '200, 400, 600, 800',
+                    sizes: '(min-width: 1000px) 400px, (min-width: 750px) 90vw, 112px',
+                    loading: 'lazy',
+                    alt: block.settings.image.alt
+                }}
+              {%- else -%}
+                <div class="eb-units__card-image eb-units__card-image--placeholder">
+                  {{ 'lifestyle-1' | placeholder_svg_tag }}
+                </div>
+              {%- endif -%}
+            </div>
+            <div class="eb-units__card-body">
+              {%- if block.settings.eyebrow != blank -%}
+                <span class="eb-units__card-eyebrow">{{ block.settings.eyebrow | escape }}</span>
+              {%- endif -%}
+              {%- if block.settings.title != blank -%}
+                <h2 class="eb-units__card-title">{{ block.settings.title | escape }}</h2>
+              {%- endif -%}
+              {%- if block.settings.label != blank -%}
+                <span class="eb-units__card-label">{{ block.settings.label | escape }}</span>
+              {%- endif -%}
+              {%- if block.settings.text != blank -%}
+                <p class="eb-units__card-text">{{ block.settings.text | escape }}</p>
+              {%- endif -%}
+              {%- if block.settings.button_label != blank and block.settings.link != blank -%}
+                {%- liquid
+                  assign is_external = false
+                  if block.settings.link contains '://'
+                    unless block.settings.link contains request.host
+                      assign is_external = true
+                    endunless
+                  endif
+                -%}
+                <a
+                  class="eb-units__card-button eb-units__card-button--{{ block.settings.button_style }}"
+                  href="{{ block.settings.link }}"
+                  {% if is_external %}target="_blank" rel="noopener"{% endif %}
+                >
+                  {{- block.settings.button_label | escape -}}
+                </a>
+              {%- endif -%}
+            </div>
+          </article>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .eb-units {
+    background: var(--eb-units-bg);
+    color: var(--eb-units-text);
+    overflow: hidden;
+    padding-block: var(--eb-units-pt) var(--eb-units-pb);
+  }
+
+  .eb-units__inner {
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 20px;
+    box-sizing: border-box;
+  }
+
+  .eb-units__intro {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+    gap: 48px 72px;
+    align-items: center;
+  }
+
+  .eb-units__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .eb-units__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    font-family: var(--font-body--family);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--eb-units-accent);
+  }
+
+  .eb-units__eyebrow::before {
+    content: '';
+    width: 48px;
+    height: 1px;
+    background: var(--eb-units-accent);
+  }
+
+  .eb-units__heading {
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-size: clamp(2.375rem, 7vw, 4.75rem);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    color: var(--eb-units-text);
+  }
+
+  .eb-units__heading em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--eb-units-accent);
+  }
+
+  .eb-units__text {
+    margin: 0;
+    max-width: 30rem;
+    font-size: clamp(0.9375rem, 1.6vw, 1.1875rem);
+    font-weight: 300;
+    line-height: 1.65;
+    color: color-mix(in srgb, var(--eb-units-text) 80%, transparent);
+  }
+
+  .eb-units__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-block-start: 4px;
+  }
+
+  .eb-units__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 3rem;
+    padding-inline: 24px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid var(--eb-units-accent);
+  }
+
+  .eb-units__button--solid {
+    background: var(--eb-units-accent);
+    color: #111111;
+  }
+
+  .eb-units__button--solid:hover {
+    background: #e2c79f;
+    border-color: #e2c79f;
+  }
+
+  .eb-units__button--outline {
+    background: transparent;
+    color: var(--eb-units-accent);
+  }
+
+  .eb-units__button--outline:hover {
+    background: color-mix(in srgb, var(--eb-units-accent) 12%, transparent);
+  }
+
+  .eb-units__portrait {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    justify-self: center;
+    margin-block-end: 24px;
+  }
+
+  .eb-units__frame {
+    position: absolute;
+    inset: 24px -24px -24px 24px;
+    border: 1px solid var(--eb-units-accent);
+    border-radius: 220px 220px 0 0;
+  }
+
+  .eb-units__portrait-image {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 35%;
+    border-radius: 220px 220px 0 0;
+    overflow: hidden;
+  }
+
+  .eb-units__portrait-image--placeholder svg {
+    width: 100%;
+    height: 100%;
+    background: #1a1815;
+  }
+
+  /* Verbindingslijnen: alleen vanaf 1000 px */
+  .eb-units__lines {
+    display: none;
+  }
+
+  .eb-units__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-block-start: 40px;
+  }
+
+  .eb-units__card {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    background: var(--eb-units-card-bg);
+    color: var(--eb-units-card-text);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .eb-units__card-media {
+    position: relative;
+    min-height: 112px;
+  }
+
+  .eb-units__card-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .eb-units__card-image--placeholder svg {
+    width: 100%;
+    height: 100%;
+    background: #e8e0d2;
+  }
+
+  .eb-units__card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 16px;
+  }
+
+  .eb-units__card-eyebrow {
+    display: none;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: #5e5547;
+  }
+
+  .eb-units__card-title {
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--eb-units-card-text);
+  }
+
+  .eb-units__card-label {
+    padding: 4px 8px;
+    font-size: 0.625rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: #111111;
+    color: #d6b587;
+  }
+
+  .eb-units__card-text {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: #4a4236;
+  }
+
+  .eb-units__card-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 2.75rem;
+    margin-block-start: 6px;
+    padding-inline: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid var(--eb-units-card-text);
+  }
+
+  .eb-units__card-button--dark {
+    background: var(--eb-units-card-text);
+    color: var(--eb-units-card-bg);
+  }
+
+  .eb-units__card-button--outline {
+    background: transparent;
+    color: var(--eb-units-card-text);
+  }
+
+  @media screen and (max-width: 749px) {
+    .eb-units {
+      padding-block: min(var(--eb-units-pt), 48px) min(var(--eb-units-pb), 48px);
+    }
+
+    .eb-units__portrait {
+      max-width: calc(100% - 16px);
+      justify-self: start;
+    }
+
+    .eb-units__frame {
+      inset: 16px -16px -16px 16px;
+    }
+
+    .eb-units__card-button {
+      padding-inline: 14px;
+      font-size: 0.6875rem;
+      letter-spacing: 0.12em;
+      text-align: center;
+    }
+
+    .eb-units__button {
+      padding-inline: 20px;
+      letter-spacing: 0.16em;
+    }
+  }
+
+  /* Tablet: kaarten onder elkaar met grote foto */
+  @media screen and (min-width: 750px) {
+    .eb-units__inner {
+      padding-inline: 40px;
+    }
+
+    .eb-units__card {
+      grid-template-columns: 1fr;
+    }
+
+    .eb-units__card-media {
+      min-height: 0;
+      aspect-ratio: 4 / 3;
+    }
+
+    .eb-units__card-body {
+      align-items: center;
+      gap: 14px;
+      padding: 32px 32px 36px;
+      text-align: center;
+    }
+
+    .eb-units__card-eyebrow {
+      display: block;
+    }
+
+    .eb-units__card-title {
+      font-size: clamp(2rem, 3.4vw, 2.75rem);
+    }
+
+    .eb-units__card-text {
+      max-width: 18.75rem;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .eb-units__card-button {
+      min-height: 3.25rem;
+      padding-inline: 32px;
+    }
+  }
+
+  /* Desktop: kaarten naast elkaar met verbindingslijnen */
+  @media screen and (min-width: 1000px) {
+    .eb-units__cards {
+      display: grid;
+      grid-template-columns: repeat(var(--eb-units-n), minmax(0, 1fr));
+      gap: 24px;
+      margin-block-start: 0;
+    }
+
+    .eb-units__card-text {
+      flex: 1;
+    }
+
+    .eb-units__card-body {
+      flex: 1;
+    }
+
+    .eb-units__card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .eb-units__lines {
+      --eb-units-gap: 24px;
+
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-block-start: 56px;
+    }
+
+    .eb-units__line-stem {
+      width: 1px;
+      height: 40px;
+      background: var(--eb-units-accent);
+    }
+
+    .eb-units__line-bar {
+      align-self: stretch;
+      height: 1px;
+      margin-inline: calc((100% - var(--eb-units-gap) * (var(--eb-units-n) - 1)) / var(--eb-units-n) / 2);
+      background: var(--eb-units-accent);
+    }
+
+    .eb-units__line-drops {
+      display: grid;
+      align-self: stretch;
+      grid-template-columns: repeat(var(--eb-units-n), minmax(0, 1fr));
+      gap: var(--eb-units-gap);
+      height: 40px;
+    }
+
+    .eb-units__line-drops span {
+      justify-self: center;
+      width: 1px;
+      height: 100%;
+      background: var(--eb-units-accent);
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "EB Opening met onderdelen",
+  "tag": "section",
+  "class": "eb-units-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Tekst"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Klein kopje",
+      "default": "Esmeralda Beauty"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Kop",
+      "info": "Zet een woord cursief (en goud) met de cursief-knop.",
+      "default": "Beauty met passie, <em>expertise</em> en excellentie."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Tekst",
+      "default": "Eén naam, drie onderdelen: behandelingen in de salon, professionele producten in de shop en binnenkort opleidingen in de academy."
+    },
+    {
+      "type": "header",
+      "content": "Knoppen"
+    },
+    {
+      "type": "text",
+      "id": "button_1_label",
+      "label": "Knop 1 (goud): tekst",
+      "default": "Direct naar de webshop"
+    },
+    {
+      "type": "url",
+      "id": "button_1_link",
+      "label": "Knop 1: link"
+    },
+    {
+      "type": "text",
+      "id": "button_2_label",
+      "label": "Knop 2 (omlijnd): tekst",
+      "default": "Zakelijk bestellen"
+    },
+    {
+      "type": "url",
+      "id": "button_2_link",
+      "label": "Knop 2: link"
+    },
+    {
+      "type": "header",
+      "content": "Portret"
+    },
+    {
+      "type": "image_picker",
+      "id": "portrait",
+      "label": "Portret",
+      "info": "Verhouding 4:5. De alt-tekst stel je in bij Content › Bestanden."
+    },
+    {
+      "type": "header",
+      "content": "Uiterlijk"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_lines",
+      "label": "Gouden verbindingslijnen tonen (vanaf 1000 px breed)",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Achtergrond",
+      "default": "#111111"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Tekst",
+      "default": "#F5EFE5"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent (goud)",
+      "default": "#D6B587"
+    },
+    {
+      "type": "color",
+      "id": "card_background",
+      "label": "Achtergrond kaarten",
+      "default": "#F5EFE5"
+    },
+    {
+      "type": "color",
+      "id": "card_text_color",
+      "label": "Tekst kaarten",
+      "default": "#111111"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Ruimte boven",
+      "min": 0,
+      "max": 160,
+      "step": 8,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Ruimte onder",
+      "min": 0,
+      "max": 160,
+      "step": 8,
+      "unit": "px",
+      "default": 104
+    }
+  ],
+  "blocks": [
+    {
+      "type": "unit",
+      "name": "Onderdeel",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Foto",
+          "info": "Verhouding 4:3. Op mobiel staat de foto links, 112 px breed."
+        },
+        {
+          "type": "text",
+          "id": "eyebrow",
+          "label": "Klein kopje",
+          "default": "Esmeralda Beauty"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titel",
+          "default": "Salon"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label (bijv. Coming soon)"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Tekst",
+          "default": "Professionele behandelingen, persoonlijke aandacht en vakmanschap."
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Knoptekst",
+          "default": "Afspraak maken"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": "Knopstijl",
+          "options": [
+            { "value": "dark", "label": "Zwart" },
+            { "value": "outline", "label": "Omlijnd" }
+          ],
+          "default": "dark"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EB Opening met onderdelen",
+      "blocks": [
+        {
+          "type": "unit",
+          "settings": {
+            "title": "Salon",
+            "text": "Professionele behandelingen, persoonlijke aandacht en vakmanschap.",
+            "button_label": "Afspraak maken",
+            "button_style": "dark"
+          }
+        },
+        {
+          "type": "unit",
+          "settings": {
+            "title": "Shop",
+            "text": "Zorgvuldig geselecteerde producten voor nagelprofessionals.",
+            "button_label": "Online shoppen",
+            "button_style": "dark"
+          }
+        },
+        {
+          "type": "unit",
+          "settings": {
+            "title": "Academy",
+            "label": "Coming soon",
+            "text": "Kennis, techniek, persoonlijke groei en professionele opleidingen.",
+            "button_label": "Houd me op de hoogte",
+            "button_style": "outline"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
