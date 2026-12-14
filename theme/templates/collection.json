@@ -9,96 +9,44 @@
  */{
   "sections": {
     "vertrouwen": {
-      "type": "section",
+      "type": "eb-trust-bar",
       "blocks": {
-        "b_1": {
-          "type": "group",
+        "punt1": {
+          "type": "item",
           "settings": {
-            "content_direction": "row",
-            "gap": 24,
-            "width": "fill",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "center",
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "b_2": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Veilig betalen met iDEAL</p>",
-                "type_preset": "custom",
-                "width": "fill",
-                "alignment": "center",
-                "max_width": "normal",
-                "text_color": "#111111",
-                "font_size": "0.875rem"
-              }
-            },
-            "b_3": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Persoonlijk advies van Esmeralda</p>",
-                "type_preset": "custom",
-                "width": "fill",
-                "alignment": "center",
-                "max_width": "normal",
-                "text_color": "#111111",
-                "font_size": "0.875rem"
-              }
-            },
-            "b_4": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Afhalen op afspraak in Nieuwendijk</p>",
-                "type_preset": "custom",
-                "width": "fill",
-                "alignment": "center",
-                "max_width": "normal",
-                "text_color": "#111111",
-                "font_size": "0.875rem"
-              }
-            },
-            "b_5": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Professionele nagelproducten</p>",
-                "type_preset": "custom",
-                "width": "fill",
-                "alignment": "center",
-                "max_width": "normal",
-                "text_color": "#111111",
-                "font_size": "0.875rem"
-              }
-            }
-          },
-          "block_order": [
-            "b_2",
-            "b_3",
-            "b_4",
-            "b_5"
-          ]
+            "icon": "lock",
+            "text": "Veilig betalen met iDEAL"
+          }
+        },
+        "punt2": {
+          "type": "item",
+          "settings": {
+            "icon": "chat",
+            "text": "Persoonlijk advies van Esmeralda"
+          }
+        },
+        "punt3": {
+          "type": "item",
+          "settings": {
+            "icon": "pin",
+            "text": "Afhalen op afspraak in Nieuwendijk"
+          }
+        },
+        "punt4": {
+          "type": "item",
+          "settings": {
+            "icon": "bottle",
+            "text": "Professionele nagelproducten"
+          }
         }
       },
       "block_order": [
-        "b_1"
+        "punt1",
+        "punt2",
+        "punt3",
+        "punt4"
       ],
-      "settings": {
-        "content_direction": "column",
-        "gap": 24,
-        "section_width": "page-width",
-        "background_color": "#EFE5D6",
-        "padding-block-start": 14,
-        "padding-block-end": 14,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "flex-start",
-        "horizontal_alignment": "flex-start",
-        "section_height": ""
-      }
+      "settings": {}
     },
     "section": {
       "type": "section",
