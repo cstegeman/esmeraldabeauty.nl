@@ -135,11 +135,77 @@
         "link_1_url": "/pages/professionals",
         "link_2_text": ""
       }
+    },
+    "eb_chips": {
+      "type": "eb-category-chips",
+      "blocks": {
+        "chip_gelpolish": {
+          "type": "category",
+          "settings": {
+            "collection": "gelpolish"
+          }
+        },
+        "chip_biab": {
+          "type": "category",
+          "settings": {
+            "collection": "biab"
+          }
+        },
+        "chip_gelpotjes": {
+          "type": "category",
+          "settings": {
+            "collection": "gelpotjes"
+          }
+        },
+        "chip_base-primer-top": {
+          "type": "category",
+          "settings": {
+            "collection": "base-primer-top",
+            "label": "Base & top"
+          }
+        },
+        "chip_nail-art": {
+          "type": "category",
+          "settings": {
+            "collection": "nail-art"
+          }
+        },
+        "chip_penselen": {
+          "type": "category",
+          "settings": {
+            "collection": "penselen"
+          }
+        },
+        "chip_apparatuur": {
+          "type": "category",
+          "settings": {
+            "collection": "apparatuur"
+          }
+        },
+        "chip_materialen": {
+          "type": "category",
+          "settings": {
+            "collection": "materialen"
+          }
+        }
+      },
+      "block_order": [
+        "chip_gelpolish",
+        "chip_biab",
+        "chip_gelpotjes",
+        "chip_base-primer-top",
+        "chip_nail-art",
+        "chip_penselen",
+        "chip_apparatuur",
+        "chip_materialen"
+      ],
+      "settings": {}
     }
   },
   "order": [
     "header_announcements_9jGBFp",
     "eb_topbar",
-    "header_section"
+    "header_section",
+    "eb_chips"
   ]
 }

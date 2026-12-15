@@ -1,0 +1,166 @@
+{% comment %}
+  Section contract.
+  Alleen op mobiel (onder 750 px): een horizontaal scrollbare rij ronde categoriefoto's met de naam eronder.
+  Op desktop vervangt het hoofdmenu deze rij. Bedoeld in de koptekstgroep, onder de header.
+  @example
+  Acht blokken "Categorie", elk met een collectie; de foto komt van de collectie, of van een eigen foto.
+{% endcomment %}
+
+<nav
+  class="eb-chips"
+  aria-label="{{ section.settings.aria_label | escape }}"
+  style="
+    --eb-chips-bg: {{ section.settings.background_color }};
+    --eb-chips-text: {{ section.settings.text_color }};
+    --eb-chips-border: {{ section.settings.border_color }};
+    --eb-chips-line: {{ section.settings.line_color }};
+  "
+>
+  <ul class="eb-chips__list">
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign chip_collection = block.settings.collection
+        assign chip_title = block.settings.label
+        if chip_title == blank and chip_collection != blank
+          assign chip_title = chip_collection.title
+        endif
+        assign chip_image = block.settings.image
+        if chip_image == blank and chip_collection != blank
+          assign chip_image = chip_collection.image
+          if chip_image == blank
+            assign chip_image = chip_collection.products.first.featured_image
+          endif
+        endif
+      -%}
+      {%- if chip_collection != blank -%}
+        <li class="eb-chips__item" {{ block.shopify_attributes }}>
+          <a class="eb-chips__link" href="{{ chip_collection.url }}">
+            <span class="eb-chips__circle">
+              {%- if chip_image != blank -%}
+                {{
+                  chip_image
+                  | image_url: width: 192
+                  | image_tag: class: 'eb-chips__image', widths: '64, 128, 192', sizes: '64px', loading: 'lazy', alt: ''
+                }}
+              {%- endif -%}
+            </span>
+            <span class="eb-chips__label">{{ chip_title | escape }}</span>
+          </a>
+        </li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+</nav>
+
+{% stylesheet %}
+  .eb-chips {
+    background: var(--eb-chips-bg);
+    border-block-end: 1px solid var(--eb-chips-line);
+    padding-block: 12px 14px;
+  }
+
+  .eb-chips__list {
+    display: flex;
+    gap: 12px;
+    margin: 0;
+    padding: 0 20px;
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .eb-chips__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .eb-chips__item {
+    flex: none;
+    width: 72px;
+    scroll-snap-align: start;
+  }
+
+  .eb-chips__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--eb-chips-text);
+    font-size: 0.75rem;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .eb-chips__circle {
+    display: block;
+    width: 64px;
+    height: 64px;
+    border: 1px solid var(--eb-chips-border);
+    border-radius: 50%;
+    background: #e4d3b8;
+    overflow: hidden;
+  }
+
+  .eb-chips__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media screen and (min-width: 750px) {
+    .eb-chips {
+      display: none;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "EB Categorie-rondjes",
+  "tag": "section",
+  "class": "eb-chips-section",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Deze rij is alleen zichtbaar op mobiel (onder 750 px). Op desktop staat het hoofdmenu."
+    },
+    {
+      "type": "text",
+      "id": "aria_label",
+      "label": "Naam voor schermlezers",
+      "default": "Snel naar de webshop"
+    },
+    { "type": "color", "id": "background_color", "label": "Achtergrond", "default": "#F5EFE5" },
+    { "type": "color", "id": "text_color", "label": "Tekst", "default": "#1A1714" },
+    { "type": "color", "id": "border_color", "label": "Rand rond de foto", "default": "#D6B587" },
+    { "type": "color", "id": "line_color", "label": "Lijn onderaan", "default": "#E0D2BE" }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Categorie",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collectie" },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Eigen foto",
+          "info": "Leeg laten: dan wordt de foto van de collectie gebruikt (of van het eerste product)."
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Eigen naam",
+          "info": "Leeg laten: dan wordt de naam van de collectie gebruikt."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "EB Categorie-rondjes" }
+  ]
+}
+{% endschema %}
