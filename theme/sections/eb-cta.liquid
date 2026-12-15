@@ -1,0 +1,127 @@
+{% comment %}
+  Section contract.
+  Gecentreerde afsluiter op zwart: grote gouden kop, tekst en één knop.
+  @example
+  Kop "Elevate your craftsmanship", tekst en knop "Ontdek de webshop".
+{% endcomment %}
+
+<div
+  class="eb-cta"
+  style="
+    --eb-cta-bg: {{ section.settings.background_color }};
+    --eb-cta-heading: {{ section.settings.heading_color }};
+    --eb-cta-text: {{ section.settings.text_color }};
+    --eb-cta-btn-bg: {{ section.settings.button_background }};
+    --eb-cta-btn-text: {{ section.settings.button_text_color }};
+  "
+>
+  <div class="eb-cta__inner">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="eb-cta__heading">{{ section.settings.heading }}</h2>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <p class="eb-cta__text">{{ section.settings.text | escape }}</p>
+    {%- endif -%}
+    {%- if section.settings.button_label != blank and section.settings.button_link != blank -%}
+      <a class="eb-cta__button" href="{{ section.settings.button_link }}">{{ section.settings.button_label | escape }}</a>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .eb-cta {
+    background: var(--eb-cta-bg);
+    border-block-end: 1px solid #2b2621;
+  }
+
+  .eb-cta__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 880px;
+    margin-inline: auto;
+    padding: 56px 20px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  .eb-cta__heading {
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-size: clamp(2.125rem, 6vw, 3.75rem);
+    font-weight: 500;
+    line-height: 1.05;
+    color: var(--eb-cta-heading);
+  }
+
+  .eb-cta__text {
+    margin: 0;
+    max-width: 38.75rem;
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    font-weight: 300;
+    line-height: 1.65;
+    color: var(--eb-cta-text);
+  }
+
+  .eb-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 3rem;
+    margin-block-start: 8px;
+    padding-inline: 32px;
+    background: var(--eb-cta-btn-bg);
+    color: var(--eb-cta-btn-text);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .eb-cta__button:hover {
+    background: #e2c79f;
+  }
+
+  @media screen and (min-width: 750px) {
+    .eb-cta__inner {
+      gap: 24px;
+      padding: 96px 40px;
+    }
+
+    .eb-cta__button {
+      min-height: 3.5rem;
+      padding-inline: 48px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "EB Afsluiter met knop",
+  "tag": "section",
+  "class": "eb-cta-section",
+  "settings": [
+    { "type": "inline_richtext", "id": "heading", "label": "Kop", "default": "Elevate your craftsmanship" },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Tekst",
+      "default": "Ontdek zorgvuldig geselecteerde professionele nagelproducten en geef jouw vakmanschap de kwaliteit die het verdient."
+    },
+    { "type": "text", "id": "button_label", "label": "Knoptekst", "default": "Ontdek de webshop" },
+    { "type": "url", "id": "button_link", "label": "Knoplink" },
+    { "type": "header", "content": "Kleuren" },
+    { "type": "color", "id": "background_color", "label": "Achtergrond", "default": "#111111" },
+    { "type": "color", "id": "heading_color", "label": "Kop", "default": "#D6B587" },
+    { "type": "color", "id": "text_color", "label": "Tekst", "default": "#E6DDD0" },
+    { "type": "color", "id": "button_background", "label": "Knop", "default": "#D6B587" },
+    { "type": "color", "id": "button_text_color", "label": "Knoptekst", "default": "#111111" }
+  ],
+  "presets": [
+    { "name": "EB Afsluiter met knop" }
+  ]
+}
+{% endschema %}

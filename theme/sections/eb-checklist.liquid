@@ -1,0 +1,175 @@
+{% comment %}
+  Section contract.
+  Twee kolommen: links klein kopje, kop en tekst, rechts een lijst met gouden vinkjes en scheidingslijnen.
+  Standaard op zwart (Pagina Over Esmeralda: "Waarom Esmeralda Beauty Shop?").
+  @example
+  Kop "Waarom Esmeralda Beauty Shop?" met vijf blokken "Punt".
+{% endcomment %}
+
+<div
+  class="eb-checklist"
+  style="
+    --eb-cl-bg: {{ section.settings.background_color }};
+    --eb-cl-text: {{ section.settings.text_color }};
+    --eb-cl-muted: {{ section.settings.muted_color }};
+    --eb-cl-accent: {{ section.settings.accent_color }};
+    --eb-cl-line: {{ section.settings.line_color }};
+  "
+>
+  <div class="eb-checklist__inner">
+    <div class="eb-checklist__copy">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="eb-checklist__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="eb-checklist__heading">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <p class="eb-checklist__text">{{ section.settings.text | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    {%- if section.blocks.size > 0 -%}
+      <ul class="eb-checklist__list">
+        {%- for block in section.blocks -%}
+          <li class="eb-checklist__item" {{ block.shopify_attributes }}>
+            <svg class="eb-checklist__check" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l3 3 5-6"/>
+            </svg>
+            <span>{{ block.settings.text | escape }}</span>
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .eb-checklist {
+    background: var(--eb-cl-bg);
+    color: var(--eb-cl-text);
+  }
+
+  .eb-checklist__inner {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+    align-items: start;
+    gap: 40px 72px;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding: 56px 20px;
+    box-sizing: border-box;
+  }
+
+  .eb-checklist__copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .eb-checklist__eyebrow {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--eb-cl-accent);
+  }
+
+  .eb-checklist__heading {
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-size: clamp(1.875rem, 4.4vw, 3.25rem);
+    font-weight: 500;
+    line-height: 1.08;
+    color: var(--eb-cl-text);
+  }
+
+  .eb-checklist__text {
+    margin: 0;
+    max-width: 35rem;
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    line-height: 1.75;
+    color: var(--eb-cl-muted);
+  }
+
+  .eb-checklist__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-block-start: 1px solid var(--eb-cl-line);
+  }
+
+  .eb-checklist__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding-block: 18px;
+    border-block-end: 1px solid var(--eb-cl-line);
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    line-height: 1.5;
+    color: var(--eb-cl-text);
+  }
+
+  .eb-checklist__check {
+    flex: none;
+    margin-block-start: 1px;
+    color: var(--eb-cl-accent);
+  }
+
+  @media screen and (min-width: 750px) {
+    .eb-checklist__inner {
+      padding: 104px 40px;
+    }
+
+    .eb-checklist__item {
+      padding-block: 22px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "EB Checklist",
+  "tag": "section",
+  "class": "eb-checklist-section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Klein kopje", "default": "Waarom bij Esmeralda" },
+    { "type": "inline_richtext", "id": "heading", "label": "Kop", "default": "Waarom Esmeralda Beauty Shop?" },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Tekst",
+      "default": "Of je nu aan het begin van jouw carrière staat of al jarenlang werkzaam bent als nagelstyliste, ik wil je ondersteunen bij het maken van de juiste productkeuzes en het verder ontwikkelen van jouw vakmanschap."
+    },
+    { "type": "header", "content": "Kleuren" },
+    { "type": "color", "id": "background_color", "label": "Achtergrond", "default": "#111111" },
+    { "type": "color", "id": "text_color", "label": "Tekst en kop", "default": "#F5EFE5" },
+    { "type": "color", "id": "muted_color", "label": "Lopende tekst", "default": "#C9BFB0" },
+    { "type": "color", "id": "accent_color", "label": "Accent (goud)", "default": "#D6B587" },
+    { "type": "color", "id": "line_color", "label": "Scheidingslijnen", "default": "#2B2621" }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Punt",
+      "settings": [
+        { "type": "text", "id": "text", "label": "Tekst", "default": "Zorgvuldig geselecteerde professionele nagelproducten." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EB Checklist",
+      "blocks": [
+        { "type": "item", "settings": { "text": "Zorgvuldig geselecteerde professionele nagelproducten." } },
+        { "type": "item", "settings": { "text": "Praktijkervaring en kennis van de nagelbranche." } },
+        { "type": "item", "settings": { "text": "Persoonlijk contact en productadvies." } },
+        { "type": "item", "settings": { "text": "Aandacht voor kwaliteit en service." } },
+        { "type": "item", "settings": { "text": "Zorgvuldig verpakte bestellingen." } }
+      ]
+    }
+  ]
+}
+{% endschema %}
