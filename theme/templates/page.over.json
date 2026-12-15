@@ -103,7 +103,8 @@
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/portret-koper-wit.jpg"
               }
             }
           },
@@ -294,7 +295,8 @@
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/werk-penseel.jpg"
               }
             }
           },
@@ -343,7 +345,8 @@
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/vijl.jpg"
               }
             }
           },

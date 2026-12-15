@@ -20,7 +20,8 @@
             "text": "Professionele behandelingen, persoonlijke aandacht en vakmanschap.",
             "button_label": "Afspraak maken",
             "link": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
-            "button_style": "dark"
+            "button_style": "dark",
+            "image": "shopify://shop_images/werk-penseel.jpg"
           }
         },
         "shop": {
@@ -32,7 +33,8 @@
             "text": "Zorgvuldig geselecteerde producten voor nagelprofessionals.",
             "button_label": "Online shoppen",
             "link": "shopify://collections/all",
-            "button_style": "dark"
+            "button_style": "dark",
+            "image": "shopify://shop_images/bordeaux-glitter.jpg"
           }
         },
         "academy": {
@@ -44,7 +46,8 @@
             "text": "Kennis, techniek, persoonlijke groei en professionele opleidingen.",
             "button_label": "Houd me op de hoogte",
             "link": "shopify://pages/academy",
-            "button_style": "outline"
+            "button_style": "outline",
+            "image": "shopify://shop_images/vijl.jpg"
           }
         }
       },
@@ -55,7 +58,8 @@
       ],
       "settings": {
         "button_1_link": "shopify://collections/all",
-        "button_2_link": "shopify://pages/professionals"
+        "button_2_link": "shopify://pages/professionals",
+        "portrait": "shopify://shop_images/portret-koper-zwart.jpg"
       }
     },
     "vertrouwen": {
@@ -814,7 +818,8 @@
             "b_55": {
               "type": "image",
               "settings": {
-                "image_ratio": "portrait"
+                "image_ratio": "portrait",
+                "image": "shopify://shop_images/portret-bank.jpg"
               }
             }
           },
@@ -1019,28 +1024,32 @@
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-bordeaux.jpg"
               }
             },
             "b_69": {
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-bordeaux2.jpg"
               }
             },
             "b_70": {
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-rood.jpg"
               }
             },
             "b_71": {
               "type": "image",
               "settings": {
                 "image_ratio": "portrait",
-                "width": "fill"
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-roze.jpg"
               }
             }
           },
