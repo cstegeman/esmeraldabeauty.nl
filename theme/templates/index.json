@@ -1174,10 +1174,10 @@
               "settings": {
                 "content_direction": "column",
                 "gap": 16,
-                "width": "fill",
+                "width": "custom",
                 "horizontal_alignment": "flex-start",
                 "vertical_alignment": "flex-start",
-                "horizontal_alignment_flex_direction_column": "flex-start",
+                "horizontal_alignment_flex_direction_column": "center",
                 "vertical_alignment_flex_direction_column": "flex-start",
                 "padding-block-start": 24,
                 "padding-block-end": 24,
@@ -1187,13 +1187,19 @@
                 "border": "solid",
                 "border_width": 1,
                 "border_color": "#2B2621",
-                "link": "shopify://collections/by-donja"
+                "link": "shopify://collections/by-donja",
+                "custom_width": 25
               },
               "blocks": {
                 "b_79": {
                   "type": "image",
                   "settings": {
-                    "image_ratio": "landscape"
+                    "image_ratio": "adapt",
+                    "image": "shopify://shop_images/bydonja-logo-transparant.png",
+                    "width": "custom",
+                    "custom_width": 70,
+                    "width_mobile": "custom",
+                    "custom_width_mobile": 70
                   }
                 },
                 "b_80": {
@@ -1202,7 +1208,7 @@
                     "text": "<h4>By Donja</h4>",
                     "type_preset": "h4",
                     "width": "fit-content",
-                    "alignment": "left",
+                    "alignment": "center",
                     "max_width": "normal",
                     "text_color": "#F5EFE5"
                   }
