@@ -6,7 +6,7 @@ Lees naast dit bestand `AGENTS.md` (repo-indeling en npm-scripts) en, vóór je 
 
 Dit repo is het Shopify-thema van **esmeraldabeauty.nl**: één website voor Esmeralda Beauty met drie onderdelen, **Salon**, **Shop** (webshop met professionele nagelproducten, vooral By Donja) en **Academy** (opleidingen, nog "coming soon").
 
-- Basis: Shopify-thema **Horizon 4.5.0**, gedupliceerd als ontwikkelkopie ("EB - in ontwikkeling", thema-ID **214892216650**).
+- Basis: Shopify-thema **Horizon 4.5.0**, gedupliceerd als ontwikkelkopie ("EB - in ontwikkeling", thema-ID **214892216650**; sinds 15-12-2026 het gepubliceerde thema, zie werkregel 1).
 - Winkel: `dkyuup-xt.myshopify.com` (afgeschermd met wachtwoord, nog niet live).
 - Eigenaar van de winkel: Esmeralda Stegeman-Reyes. Ontwikkelaar: Chris, via een samenwerkersaccount.
 - Doel: het ontwerp in `_handoff/design/` zo dicht mogelijk benaderen, **en** Esmeralda moet na oplevering alles zelf kunnen aanpassen in de thema-editor.
@@ -14,7 +14,9 @@ Dit repo is het Shopify-thema van **esmeraldabeauty.nl**: één website voor Esm
 
 ## Werkregels (altijd volgen)
 
-1. **Nooit publiceren en nooit naar het live thema pushen.** Gebruik `shopify theme publish` niet. Push alleen met `npm run push` (die richt zich op de ontwikkelkopie 214892216650). Pas de winkel of het thema-ID in `package.json` niet aan. Twijfel je welk thema het is, vraag het.
+1. **Nooit publiceren.** Gebruik `shopify theme publish` niet; publiceren doet Chris zelf in de admin. Push alleen met `npm run push` (die richt zich op thema 214892216650). Pas de winkel of het thema-ID in `package.json` niet aan. Twijfel je welk thema het is, vraag het.
+   - **Sinds 15 december 2026 is thema 214892216650 ("EB - in ontwikkeling") het live thema**, op uitdrukkelijk verzoek van Chris, omdat de pagina-sjablonen anders niet te koppelen zijn in de admin. De winkel zit nog achter het wachtwoord ("Opening soon"), dus bezoekers zien niets. Horizon (21388319162) staat ongepubliceerd als terugvaloptie. Pushen naar 214892216650 mag daarom, maar zolang de winkel achter het wachtwoord zit; haalt Chris het wachtwoord weg, vraag dan eerst opnieuw hoe we werken.
+   - Vóór de echte livegang: laat Chris het thema dupliceren als nieuwe ontwikkelkopie, en richt dan de scripts in `package.json` (door Chris) op die kopie.
 2. **Eerst pullen, dan pushen.** Instellingen uit de thema-editor staan in `config/settings_data.json`, `templates/*.json` en `sections/*-group.json`. Draai `npm run pull` aan het begin van elke sessie en vóór elke push, bekijk de diff en commit die eerst, anders overschrijf je wijzigingen die in de editor zijn gedaan.
 3. **Standaard eerst, maatwerk alleen waar nodig.** Bekijk eerst of een bestaande Horizon-sectie of -blok het kan, met instellingen. Horizon is opgebouwd met theme blocks (map `blocks/`): volg het patroon van bestaande secties en blokken.
 4. **Maatwerk heeft het voorvoegsel `eb-`** (bijv. `sections/eb-units.liquid`, `blocks/eb-trust-item.liquid`, `assets/eb.css`). Pas bestaande Horizon-bestanden zo min mogelijk aan; als het moet, houd de wijziging klein en zet er een korte Liquid-commentaarregel bij (`{%- comment -%} EB: ... {%- endcomment -%}`), zodat thema-updates later te overzien zijn.
