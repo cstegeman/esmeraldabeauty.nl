@@ -103,8 +103,9 @@ Uitgangspunten: Salon = alleen informatie en portfolio, geen boeking. Geen autom
 - [ ] E: salonfoto's (nu staat `werk-penseel.jpg` in de opening als tijdelijke foto), definitieve specialisaties, behandelingen en prijzen (sectie "Behandelingen en prijzen": groepen en regels toevoegen in de editor).
 
 ### 4.3 Homepage "Voor professionals" (K)
-- [ ] Teksten in `templates/index.json` sectie `professionals` vervangen door die uit de mail (koptekst, intro, knop "Zakelijk account aanvragen", drie punten 01 Exclusieve voordelen, 02 Snel opnieuw bestellen, 03 Persoonlijk contact). Vormgeving en indeling ongewijzigd. Geen woorden als korting, stylistenprijs of VIP.
+- [x] Teksten in `templates/index.json` sectie `professionals` vervangen door die uit de mail (koptekst, intro, knop "Zakelijk account aanvragen", drie punten 01 Exclusieve voordelen, 02 Snel opnieuw bestellen, 03 Persoonlijk contact). Vormgeving en indeling ongewijzigd. Geen woorden als korting, stylistenprijs of VIP.
 - [ ] Knop en eventuele "Zakelijk bestellen" in `eb-units` wijzen naar de aanvraagpagina (4.4); controleer of `shopify://pages/professionals` de juiste pagina is.
+- [ ] Let op voor 4.6: de FAQ-rij "Ik ben nagelstylist, kan ik zakelijk bestellen?" belooft nog "professionele prijzen" en moet mee veranderen.
 
 ### 4.4 Zakelijk account: aanvraag, goedkeuring, beheer (C, met uitzoekwerk)
 Eerst vaststellen wat het huidige Shopify-abonnement kan; native B2B-bedrijfsaccounts met goedkeuringsflow zijn naar mijn weten aan Plus gebonden (controleren in de admin of in Shopify-documentatie, niet aannemen).
