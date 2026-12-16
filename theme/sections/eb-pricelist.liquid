@@ -1,0 +1,240 @@
+{% comment %}
+  Section contract.
+  Prijslijst van de salon: klein kopje, kop en tekst, daaronder groepskoppen en regels (naam, omschrijving, prijs).
+  Alles bewerkbaar door Esmeralda in de thema-editor: blokken toevoegen, verplaatsen en verwijderen.
+  @example
+  Kop "Behandelingen en prijzen", blok "Groep" (Nagelbehandelingen) gevolgd door blokken "Regel".
+{% endcomment %}
+
+<div
+  class="eb-pricelist"
+  style="
+    --eb-pl-bg: {{ section.settings.background_color }};
+    --eb-pl-text: {{ section.settings.text_color }};
+    --eb-pl-muted: {{ section.settings.muted_color }};
+    --eb-pl-accent: {{ section.settings.accent_color }};
+    --eb-pl-line: {{ section.settings.line_color }};
+  "
+>
+  <div class="eb-pricelist__inner">
+    <div class="eb-pricelist__intro">
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="eb-pricelist__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="eb-pricelist__heading">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.text != blank -%}
+        <p class="eb-pricelist__text">{{ section.settings.text | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    {%- if section.blocks.size > 0 or section.settings.note != blank -%}
+    <div class="eb-pricelist__body">
+    {%- if section.blocks.size > 0 -%}
+      <div class="eb-pricelist__list">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'group' -%}
+              <h3 class="eb-pricelist__group" {{ block.shopify_attributes }}>{{ block.settings.title | escape }}</h3>
+            {%- when 'row' -%}
+              <div class="eb-pricelist__row" {{ block.shopify_attributes }}>
+                <div class="eb-pricelist__info">
+                  <p class="eb-pricelist__name">{{ block.settings.name | escape }}</p>
+                  {%- if block.settings.description != blank -%}
+                    <p class="eb-pricelist__desc">{{ block.settings.description | escape }}</p>
+                  {%- endif -%}
+                </div>
+                {%- if block.settings.price != blank -%}
+                  <p class="eb-pricelist__price">{{ block.settings.price | escape }}</p>
+                {%- endif -%}
+              </div>
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+
+    {%- if section.settings.note != blank -%}
+      <p class="eb-pricelist__note">{{ section.settings.note | escape }}</p>
+    {%- endif -%}
+    </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .eb-pricelist {
+    background: var(--eb-pl-bg);
+    color: var(--eb-pl-text);
+  }
+
+  .eb-pricelist__inner {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+    align-items: start;
+    gap: 40px 72px;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding: 56px 20px;
+    box-sizing: border-box;
+  }
+
+  .eb-pricelist__body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .eb-pricelist__intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .eb-pricelist__eyebrow {
+    margin: 0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--eb-pl-accent);
+  }
+
+  .eb-pricelist__heading {
+    margin: 0;
+    font-family: var(--font-heading--family);
+    font-size: clamp(1.875rem, 4.4vw, 3.25rem);
+    font-weight: 500;
+    line-height: 1.08;
+    color: var(--eb-pl-text);
+  }
+
+  .eb-pricelist__text {
+    margin: 0;
+    max-width: 35rem;
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    line-height: 1.75;
+    color: var(--eb-pl-muted);
+  }
+
+  .eb-pricelist__group {
+    margin: 32px 0 0;
+    padding-block-end: 12px;
+    border-block-end: 1px solid var(--eb-pl-accent);
+    font-family: var(--font-heading--family);
+    font-size: clamp(1.375rem, 2.6vw, 1.75rem);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--eb-pl-text);
+  }
+
+  .eb-pricelist__list > .eb-pricelist__group:first-child {
+    margin-block-start: 0;
+  }
+
+  .eb-pricelist__row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 16px;
+    border-block-end: 1px solid var(--eb-pl-line);
+  }
+
+  .eb-pricelist__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  .eb-pricelist__name {
+    margin: 0;
+    font-size: clamp(1rem, 1.6vw, 1.125rem);
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--eb-pl-text);
+  }
+
+  .eb-pricelist__desc {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: var(--eb-pl-muted);
+  }
+
+  .eb-pricelist__price {
+    flex: none;
+    margin: 0;
+    font-size: clamp(1.0625rem, 1.8vw, 1.25rem);
+    font-weight: 500;
+    line-height: 1.4;
+    white-space: nowrap;
+    color: var(--eb-pl-accent);
+  }
+
+  .eb-pricelist__note {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--eb-pl-muted);
+  }
+
+  @media screen and (min-width: 750px) {
+    .eb-pricelist__inner {
+      padding: 104px 40px;
+    }
+
+    .eb-pricelist__row {
+      padding-block: 20px;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "EB Prijslijst",
+  "tag": "section",
+  "class": "eb-pricelist-section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Klein kopje", "default": "Prijslijst" },
+    { "type": "inline_richtext", "id": "heading", "label": "Kop", "default": "Behandelingen en prijzen" },
+    { "type": "textarea", "id": "text", "label": "Tekst" },
+    { "type": "textarea", "id": "note", "label": "Opmerking onder de lijst" },
+    { "type": "header", "content": "Kleuren" },
+    { "type": "color", "id": "background_color", "label": "Achtergrond", "default": "#F5EFE5" },
+    { "type": "color", "id": "text_color", "label": "Tekst en kop", "default": "#111111" },
+    { "type": "color", "id": "muted_color", "label": "Lopende tekst", "default": "#5E5547" },
+    { "type": "color", "id": "accent_color", "label": "Prijzen en accent (donker goud)", "default": "#7F6032" },
+    { "type": "color", "id": "line_color", "label": "Scheidingslijnen", "default": "#D2C3AB" }
+  ],
+  "blocks": [
+    {
+      "type": "group",
+      "name": "Groep",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Titel van de groep", "default": "Nagelbehandelingen" }
+      ]
+    },
+    {
+      "type": "row",
+      "name": "Regel",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Behandeling", "default": "Behandeling" },
+        { "type": "text", "id": "description", "label": "Omschrijving (optioneel)" },
+        { "type": "text", "id": "price", "label": "Prijs", "info": "Bijvoorbeeld: € 45 of vanaf € 45" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "EB Prijslijst",
+      "blocks": [
+        { "type": "group", "settings": { "title": "Nagelbehandelingen" } },
+        { "type": "row", "settings": { "name": "Behandeling", "description": "Korte omschrijving", "price": "€ 0" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

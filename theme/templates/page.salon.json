@@ -1,0 +1,398 @@
+{
+  "sections": {
+    "opening": {
+      "type": "section",
+      "blocks": {
+        "b_1": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 24,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_2": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Nagelsalon in Nieuwendijk</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#D6B587",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_3": {
+              "type": "text",
+              "settings": {
+                "text": "<h1>Welkom bij <em>Esmeralda Beauty Salon</em></h1>",
+                "type_preset": "h1",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#F5EFE5"
+              }
+            },
+            "b_4": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Sinds 2022 is Esmeralda Beauty Salon gevestigd in Nieuwendijk. Een kleinschalige, persoonlijke nagelsalon waar passie, vakmanschap, kwaliteit en oog voor detail samenkomen.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#E6DDD0"
+              }
+            },
+            "b_5": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Mijn specialisatie ligt op het gebied van professionele nagelstyling, met bijzondere aandacht voor de natuurlijke nagel, een zorgvuldige nagelopbouw en elegante resultaten.</p>",
+                "type_preset": "paragraph",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#C9BFB0"
+              }
+            }
+          },
+          "block_order": [
+            "b_2",
+            "b_3",
+            "b_4",
+            "b_5"
+          ]
+        },
+        "b_6": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_7": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill",
+                "image": "shopify://shop_images/werk-penseel.jpg"
+              }
+            }
+          },
+          "block_order": [
+            "b_7"
+          ]
+        }
+      },
+      "block_order": [
+        "b_1",
+        "b_6"
+      ],
+      "settings": {
+        "content_direction": "row",
+        "gap": 64,
+        "section_width": "page-width",
+        "background_color": "#111111",
+        "padding-block-start": 72,
+        "padding-block-end": 100,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "fundering": {
+      "type": "section",
+      "settings": {
+        "content_direction": "column",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "#EFE5D6",
+        "padding-block-start": 100,
+        "padding-block-end": 100,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      },
+      "blocks": {
+        "f1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Op afspraak</p>",
+            "type_preset": "custom",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "normal",
+            "text_color": "#7F6032",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "letter_spacing": "loose",
+            "case": "uppercase"
+          }
+        },
+        "f2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Esmeralda Beauty Salon vormt de fundering van mijn onderneming. Vanuit mijn praktijkervaring, productkennis en passie is mijn ambitie verder gegroeid naar Esmeralda Beauty Shop en Esmeralda Beauty Academy.</p>",
+            "type_preset": "paragraph",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "narrow",
+            "text_color": "#3B342B"
+          }
+        },
+        "f3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>De salon werkt uitsluitend op afspraak. Het is niet mogelijk om via deze website salonbehandelingen te boeken.</p>",
+            "type_preset": "paragraph",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "narrow",
+            "text_color": "#3B342B"
+          }
+        },
+        "f4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Passion · Expertise · Excellence</p>",
+            "type_preset": "custom",
+            "width": "fit-content",
+            "alignment": "center",
+            "max_width": "normal",
+            "text_color": "#111111",
+            "font": "var(--font-heading--family)",
+            "font_size": "2rem"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ]
+    },
+    "specialisaties": {
+      "type": "eb-checklist",
+      "settings": {
+        "eyebrow": "Specialisaties",
+        "heading": "Professionele nagelstyling",
+        "text": "Mijn focus ligt op professionele nagelstyling, met aandacht voor het natuurlijke resultaat."
+      },
+      "blocks": {
+        "s1": {
+          "type": "item",
+          "settings": {
+            "text": "Aandacht voor de natuurlijke nagel"
+          }
+        },
+        "s2": {
+          "type": "item",
+          "settings": {
+            "text": "Zorgvuldige nagelopbouw"
+          }
+        },
+        "s3": {
+          "type": "item",
+          "settings": {
+            "text": "Elegante resultaten"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    "prijslijst": {
+      "type": "eb-pricelist",
+      "settings": {
+        "eyebrow": "Prijslijst",
+        "heading": "Behandelingen en prijzen",
+        "text": "Mijn behandelingen en prijzen volgen binnenkort."
+      },
+      "blocks": {},
+      "block_order": []
+    },
+    "nagelwerk": {
+      "type": "section",
+      "blocks": {
+        "b_64": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 12,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_65": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Uit de salon</p>",
+                "type_preset": "custom",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#7F6032",
+                "font": "var(--font-subheading--family)",
+                "font_size": "0.75rem",
+                "letter_spacing": "loose",
+                "case": "uppercase"
+              }
+            },
+            "b_66": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Mijn nagelwerk</h2>",
+                "type_preset": "h2",
+                "width": "fit-content",
+                "alignment": "left",
+                "max_width": "normal",
+                "text_color": "#111111"
+              }
+            }
+          },
+          "block_order": [
+            "b_65",
+            "b_66"
+          ]
+        },
+        "b_67": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "gap": 16,
+            "width": "fill",
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "flex-start",
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "flex-start",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "b_68": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-bordeaux.jpg"
+              }
+            },
+            "b_69": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-bordeaux2.jpg"
+              }
+            },
+            "b_70": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-rood.jpg"
+              }
+            },
+            "b_71": {
+              "type": "image",
+              "settings": {
+                "image_ratio": "portrait",
+                "width": "fill",
+                "image": "shopify://shop_images/nagels-roze.jpg"
+              }
+            }
+          },
+          "block_order": [
+            "b_68",
+            "b_69",
+            "b_70",
+            "b_71"
+          ]
+        },
+        "b_72": {
+          "type": "button",
+          "settings": {
+            "label": "Volg @esmeraldabeauty.nl op Instagram",
+            "link": "https://www.instagram.com/esmeraldabeauty.nl",
+            "style_class": "button-custom",
+            "custom_button_background": "rgba(0,0,0,0)",
+            "custom_button_text": "#111111",
+            "custom_button_border": "#111111"
+          }
+        }
+      },
+      "block_order": [
+        "b_64",
+        "b_67",
+        "b_72"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 24,
+        "section_width": "page-width",
+        "background_color": "#EFE5D6",
+        "padding-block-start": 96,
+        "padding-block-end": 96,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-start",
+        "horizontal_alignment": "flex-start",
+        "section_height": ""
+      }
+    },
+    "afsluiter": {
+      "type": "eb-cta",
+      "settings": {
+        "heading": "Esmeralda Beauty Shop",
+        "text": "Zorgvuldig geselecteerde professionele nagelproducten, persoonlijk verzonden door Esmeralda.",
+        "button_label": "Ontdek de webshop",
+        "button_link": "shopify://collections/all"
+      },
+      "blocks": {},
+      "block_order": []
+    }
+  },
+  "order": [
+    "opening",
+    "fundering",
+    "specialisaties",
+    "prijslijst",
+    "nagelwerk",
+    "afsluiter"
+  ]
+}
