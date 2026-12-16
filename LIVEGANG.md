@@ -41,13 +41,13 @@ Volgorde per onderdeel: `npm run pull` → bouwen → `npm run check` (nu 0 erro
 - Het wachtwoord van de winkel (ooit in een log gelekt) niet gebruiken of herhalen. Chris logt zelf in.
 - Generatorscripts van Claude staan in de scratchpad (niet in de repo) en zijn deels verouderd: `over.py` bevat nog de verwijderde sectie `gezin`; `build.py` loopt achter op `index.json`. Niet opnieuw draaien zonder diff.
 
-## 3. To-do
+## 3. To-do (algemeen)
 
 Eigenaar: **E** = Esmeralda, **C** = Chris, **K** = Claude (in de repo).
 
 ### Thema (K, na akkoord van Chris)
 - [ ] Footer volgens ontwerp: kolommen met menu's `esmeralda-beauty` en `klantenservice`, adres/KvK/btw, monogram; alleen Instagram en TikTok als social links (nu standaard Facebook/YouTube/X). Controleer eerst in de repo of dit al gedaan is.
-- [ ] Bovenbalk-menu `bovenbalk` (Salon · Shop · Academy) tonen: Horizon heeft geen tweede menu boven de header, dus `eb-` blok/sectie in `header-group.json` met `link_list`-instelling (default `bovenbalk`). Controleer eerst of dit al bestaat.
+- [x] Bovenbalk-menu: bestaat als `sections/eb-topbar.liquid` (sectie `eb_topbar` in `header-group.json`). De knop "Afspraak maken" daarin moet weg of "Ontdek de salon" worden, zie 4.
 - [ ] Kleurschema's/palet nalopen en contrast (goud op crème → `#7F6032` voor tekst).
 - [ ] Lettergewicht Cormorant/Jost op Medium waar het ontwerp 500 heeft.
 - [ ] Optioneel: gouden kader om portret op Over, "Esmeralda Beauty" goud in de Over-H1; paginabreedte en H1/H2-maten naast `_handoff/design/*.dc.html` leggen; sticky header beslissen.
@@ -59,10 +59,10 @@ Eigenaar: **E** = Esmeralda, **C** = Chris, **K** = Claude (in de repo).
 - [ ] E: keuze merken naast By Donja (NailSkillz, MG Art Gel, STALEKS) – tot akkoord niet tonen.
 - [ ] E: foto voor categorie BIAB (collectie `biab` heeft geen afbeelding; het rondje in `eb-category-chips` is leeg). Daarna in collectie zetten of op het block `eb_chips` instellen.
 - [ ] E: foto's van de salon en later van trainingen.
-- [ ] C: boekingslink van de salon (https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb) geeft een fout; bevestigen en aanpassen in menu `bovenbalk`, `eb-units` (Salon-kaart) en de `meer`-sectie op Over.
+- [x] Boekingslink: vervalt. Esmeralda wil geen online afspraken via de site, zie 4.
 
 ### Producten (C/E, admin)
-- [ ] Producten aanmaken met **producttype** (`Gelpolish`, `BIAB`, `Gelpotjes`, `Base, primer & top`, `Nail art`, `Penselen`, `Apparatuur`, `Materialen`, `Cadeaubon`), **verkoper** (`By Donja`) en tag `nieuw` waar van toepassing; de automatische collecties (`gelpolish`, `biab`, `gelpotjes`, `base-primer-top`, `nail-art`, `penselen`, `apparatuur`, `materialen`, `cadeaubonnen`, `by-donja`, `nieuw`) vullen zich daaruit.
+- [ ] Producten aanmaken (denk aan de kortingsregels in 4.5) met **producttype** (`Gelpolish`, `BIAB`, `Gelpotjes`, `Base, primer & top`, `Nail art`, `Penselen`, `Apparatuur`, `Materialen`, `Cadeaubon`), **verkoper** (`By Donja`) en tag `nieuw` waar van toepassing; de automatische collecties (`gelpolish`, `biab`, `gelpotjes`, `base-primer-top`, `nail-art`, `penselen`, `apparatuur`, `materialen`, `cadeaubonnen`, `by-donja`, `nieuw`) vullen zich daaruit.
 - [ ] Testproducten verwijderen.
 - [ ] Nakijken dat de ronde categoriefoto's (`eb-category-chips`) en de homepage-categorietegels afbeeldingen krijgen (collectie-afbeelding of eerste product).
 
@@ -71,7 +71,7 @@ Eigenaar: **E** = Esmeralda, **C** = Chris, **K** = Claude (in de repo).
 - [ ] Verzendzones en tarieven, afhalen op afspraak (Nieuwendijk) als leveringsoptie.
 - [ ] App voor verzendlabels.
 - [ ] App "meld mij bij voorraad" (productkaarten tonen al de knop bij uitverkocht).
-- [ ] B2B-prijzen voor nagelstylisten (pagina `professionals` en knop "Zakelijk bestellen" wijzen daarheen).
+- [ ] Zakelijke accounts (zonder prijzen/kortingen), zie 4.
 - [ ] Academy-aanmelding: controleren dat het nieuwsbriefformulier klanten de tag `academy-interesse` geeft.
 - [ ] Beleidspagina's (privacy, voorwaarden, verzending, retour) in Instellingen › Beleid; footer verwijst ernaar.
 
@@ -80,3 +80,87 @@ Eigenaar: **E** = Esmeralda, **C** = Chris, **K** = Claude (in de repo).
 - [ ] Thema dupliceren als nieuwe ontwikkelkopie; Chris richt dan `package.json`-scripts op die kopie; `CLAUDE.md` bijwerken (werkregel 1 en basisregel).
 - [ ] Testbestelling doen (betaling, verzendkosten, afhalen, bevestigingsmail).
 - [ ] Wachtwoord van de winkel weghalen. **Vanaf dat moment is pushen naar het live thema niet meer zonder overleg**: Claude vraagt dan eerst hoe er gewerkt wordt.
+
+## 4. Wensen van Esmeralda (mail van 16-12-2026)
+
+De volledige teksten staan in `_handoff/teksten-esmeralda-2026-12-16.md` (daar overnemen, niet uit het hoofd). Let op: zinnen in die mail die een opdracht aan Chris zijn ("De definitieve verwerkingstermijn lever ik later aan", "Graag een klikbare verwijzing toevoegen") komen **niet** op de site.
+
+Uitgangspunten: Salon = alleen informatie en portfolio, geen boeking. Geen automatische zakelijke kortingen, geen vaste stylistenprijzen, geen VIP-programma. Luxe huisstijl behouden. Geen extra betaald abonnement of betaalde app zonder overleg: eerst kosten voorleggen aan Esmeralda.
+
+### 4.1 Salon is alleen informatief (K)
+- [ ] Alle boekingslinks weghalen: `templates/index.json` (unit-kaart Salon, knop "Afspraak maken", ~regel 21–22), `templates/page.over.json` (kaart Salon in sectie `meer`, ~regel 557), menu `bovenbalk` in de admin (Salon wijst nu naar de boekingssite, opent extern) en de knop "Afspraak maken" in `sections/eb-topbar.liquid` (setting + standaardwaarde). Ook de schema-defaults "Afspraak maken" in `eb-units.liquid` (regel ~703, ~732) en `eb-topbar.liquid` (~137) aanpassen.
+- [ ] Knoptekst op de homepage en in de bovenbalk: **"Ontdek de salon"** → `shopify://pages/salon`.
+- [ ] `CLAUDE.md` bijwerken: de boekingslink bij "Vaste gegevens" en "Afspraken salon" vervalt.
+- [ ] Controle na afloop: `grep -rn "1beautyafspraak" theme/` moet leeg zijn (ook in admin-menu's en footer).
+
+### 4.2 Salonpagina (K bouwt, E levert inhoud)
+- [ ] Nieuwe pagina `salon` in de admin + sjabloon `templates/page.salon.json` (nieuw bestand: let op de pull-valkuil uit 2). Sectievolgorde: intro (tekst uit de mail; `eb-cta`/tekstsectie), foto's salon, specialisaties/behandelingen, eigen nagelwerk (standaard galerij), prijslijst, Instagram `@esmeraldabeauty.nl` (https://www.instagram.com/esmeraldabeauty.nl), afsluiter met "PASSION • EXPERTISE • EXCELLENCE". Geen wenkbrauw- of voetbehandelingen.
+- [ ] Prijslijst door Esmeralda zelf aan te passen: nieuwe sectie `sections/eb-pricelist.liquid` met blocks (groepskop en regel met naam, korte omschrijving, prijs, optioneel duur). Alles via schema-instellingen, mobiel eerst.
+- [ ] Aan de Over-pagina en homepage: de kaart Salon verwijst naar `/pages/salon` (zelfde tab).
+- [ ] E: behandelingen en prijzen (komen later), foto's van de salon (ontbreken nog), definitieve specialisaties.
+- [ ] Menu `bovenbalk` Salon → `/pages/salon` (admin, C).
+
+### 4.3 Homepage "Voor professionals" (K)
+- [ ] Teksten in `templates/index.json` sectie `professionals` vervangen door die uit de mail (koptekst, intro, knop "Zakelijk account aanvragen", drie punten 01 Exclusieve voordelen, 02 Snel opnieuw bestellen, 03 Persoonlijk contact). Vormgeving en indeling ongewijzigd. Geen woorden als korting, stylistenprijs of VIP.
+- [ ] Knop en eventuele "Zakelijk bestellen" in `eb-units` wijzen naar de aanvraagpagina (4.4); controleer of `shopify://pages/professionals` de juiste pagina is.
+
+### 4.4 Zakelijk account: aanvraag, goedkeuring, beheer (C, met uitzoekwerk)
+Eerst vaststellen wat het huidige Shopify-abonnement kan; native B2B-bedrijfsaccounts met goedkeuringsflow zijn naar mijn weten aan Plus gebonden (controleren in de admin of in Shopify-documentatie, niet aannemen).
+- [ ] Uitzoeken en aan Esmeralda voorleggen, **met kosten**: (a) zonder app: aanvraagpagina met formulier, klant krijgt tag `zakelijk-aanvraag`, goedkeuring = tag wijzigen naar `zakelijk`, meldingen via Shopify Flow of handmatige e-mail; (b) een betaalde B2B-/wholesale-registratie-app. Eis uit de mail: gratis aanvraag, persoonlijke goedkeuring, automatische ontvangstbevestiging, bevestiging na goedkeuring, zakelijke klanten apart te beheren (klantsegment op tag), bestelgeschiedenis (klantaccount), zakelijke facturen met bedrijfsgegevens.
+- [ ] Formuliervelden: voor- en achternaam, bedrijfsnaam, e-mail, telefoon, land, KvK/ondernemingsnummer, btw-nummer (indien van toepassing), website (optioneel), zakelijke Instagram (optioneel). Tekst boven het formulier, knop en bevestigingstekst staan in het tekstbestand.
+- [ ] Pagina `professionals` (bestaat al als verwijzing) of nieuwe pagina `zakelijk-account` met dit formulier; theme-sectie voor het formulier alleen als de standaard Horizon-sectie (formulier/contact) de velden niet dekt (dan `eb-`).
+- [ ] Facturen met bedrijfsgegevens: uitzoeken wat standaard kan (bedrijfsnaam in checkout, btw-nummer) en of een factuur-app nodig is (kosten voorleggen).
+- [ ] Voorlopig geen automatische korting voor zakelijke klanten: reguliere prijzen.
+
+### 4.5 Prijsbeleid By Donja: per merk en product kortingen in- of uitsluiten (C, admin; K controleert in thema)
+By Donja eist dezelfde verkoop- en actieprijzen als zijzelf, niet hoger en niet lager. Producten van By Donja mogen dus niet in eigen kortingsacties, kortingscodes, zakelijke korting of VIP-korting vallen.
+- [ ] Voorstel (native, geen app): smartcollectie **"Kortingsgeschikt"** met voorwaarden *verkoper is niet gelijk aan By Donja* en *tag is niet gelijk aan `korting-uitgesloten`*. Kortingen (codes en automatische) worden altijd beperkt tot die collectie en nooit op "alle producten" gezet. Een nieuw merk met andere voorwaarden: extra voorwaarde of tag. Per product uitsluiten: tag `korting-uitgesloten`.
+- [ ] Controleren dat een kortingscode op "specifieke collecties" een mix in het winkelwagentje goed verwerkt (By Donja-regel krijgt geen korting) met een testbestelling.
+- [ ] Actieprijzen van By Donja zet Esmeralda zelf over (verkoopprijs en doorgestreepte prijs handmatig volgens By Donja); niet automatisch.
+- [ ] Uitleg aan Esmeralda: hoe ze per product/merk bepaalt of het meedoet (tag of verkoper), en dat een korting altijd op de collectie "Kortingsgeschikt" moet staan.
+- [ ] `CLAUDE.md` aanvullen met dit prijsbeleid, zodat het niet vergeten wordt bij kortingsfuncties in het thema (bijv. geen "zakelijke korting"-teksten).
+
+### 4.6 Veelgestelde vragen op de homepage (K)
+- [ ] In `templates/index.json` sectie `faq` de vier bestaande rijen (`_accordion-row`) vervangen door de vier vragen uit de mail: verzending (zonder verwerkingstermijn invullen), afhalen (gratis, op afspraak), retourneren (14 dagen bedenktijd + link naar het retourbeleid), zakelijk bestellen (link naar het aanvraagformulier).
+- [ ] Retourlink: `/policies/refund-policy` (Instellingen › Beleid; tekst van het retourbeleid moet er dan staan, anders 404-achtig; E levert de voorwaarden).
+- [ ] Controleren in de thema-editor dat Esmeralda rijen kan toevoegen, wijzigen en verwijderen; de zes toekomstige vragen (verzendkosten, landen, betaalmethoden, productadvies, beschadigd/onvolledig, opleidingen) **niet** publiceren tot de antwoorden er zijn.
+
+### 4.7 Zelfstandig beheer (K controleert, C legt uit)
+- [ ] Alles bewerkbaar in de editor: salontekst, behandelingen en prijzen (4.2), foto's nagelwerk (galerij), FAQ (4.6), teksten over zakelijke voordelen (4.3).
+- [ ] Zakelijke aanvragen beoordelen, klanten goedkeuren, klantgroepen (segmenten) en kortingen: stappenlijst voor Esmeralda schrijven zodra 4.4 en 4.5 gekozen zijn.
+- [ ] Voor elke app of upgrade: kosten per maand aan Esmeralda voorleggen vóór installatie (zij vroeg hier uitdrukkelijk om).
+- [ ] Alle knoppen, formulieren en links testen (desktop en 390 px); alle klantteksten in correct Nederlands.
+
+## 5. Handleiding voor Esmeralda: wat past ze waar aan (concept voor de overdracht)
+
+Te gebruiken als basis voor een korte uitleg (mondeling of als pdf/pagina). Stappen en menunamen in de admin controleren vóór de overdracht; sommige zijn gebaseerd op de huidige Shopify-indeling.
+
+### Zelf doen in de thema-editor (Online winkel › Thema's › Aanpassen)
+- Teksten, koppen, knoppen, links en foto's van elke sectie op de homepage, de pagina Over en de salonpagina: sectie aanklikken in de linkerkolom, veld aanpassen, opslaan.
+- Veelgestelde vragen: rijen toevoegen, aanpassen en verwijderen (testen in de editor vóór overdracht, zie 4.6).
+- Prijslijst salon: blokken in de sectie `eb-pricelist` (zie 4.2).
+- Foto's nagelwerk in de galerij vervangen of toevoegen.
+- Alt-teksten: horen bij het bestand in Content › Bestanden, niet bij de sectie.
+- Gouden cursieve woorden in een kop: tekst selecteren en cursief maken.
+
+### Zelf doen in de admin
+- Producten: titel, omschrijving, Gebruik en Ingrediënten, foto's, prijs, voorraad.
+- Menu's: Content › Menu's. Pagina's: Online winkel › Pagina's. Beleid (retour, privacy, voorwaarden): Instellingen › Beleid.
+- E-mailmeldingen (orderbevestiging enz.): Instellingen › Meldingen.
+- Teksten op de afrekenpagina: afrekeneditor (Thema-editor › Checkout), apart van het thema.
+- Knoppen en labels uit het thema ("In winkelwagen", "Bijna uitverkocht"): thema-editor › Standaardtekst bewerken.
+
+### Alleen met uitleg van Chris
+- Zakelijke aanvragen beoordelen en klanten goedkeuren (werkwijze volgt uit 4.4).
+- Kortingen en acties: altijd op de collectie "Kortingsgeschikt" zetten, nooit op alle producten (By Donja-prijsbeleid, zie 4.5). Per product uitsluiten met tag `korting-uitgesloten`.
+- By Donja-prijzen en actieprijzen: handmatig gelijk aan By Donja houden.
+- Apps installeren of een duurder abonnement: eerst overleggen (kosten).
+
+### Aan Chris laten
+- Wijzigingen aan code, nieuwe secties of pagina-sjablonen, domein, betalingen, verzendinstellingen, thema-updates.
+- Dingen die bij het bewerken "kapot" lijken: niets verwijderen, Chris bellen; het thema kan teruggezet worden.
+
+### Nog te doen voor deze handleiding
+- [ ] Controleren of "Standaardtekst bewerken" de gewenste vaste teksten laat wijzigen (nl.json: add_to_cart, labels).
+- [ ] Controleren of FAQ-rijen toegevoegd kunnen worden zonder code.
+- [ ] Na keuze in 4.4 en 4.5 de stappen voor zakelijke goedkeuring en kortingen met schermafbeeldingen aanvullen.
