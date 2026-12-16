@@ -471,7 +471,7 @@
             "b_35": {
               "type": "text",
               "settings": {
-                "text": "<h2>Nagelstylist? <em>Shop zakelijk.</em></h2>",
+                "text": "<h2>Nagelstyliste? <em>Shop zakelijk.</em></h2>",
                 "type_preset": "h2",
                 "width": "fit-content",
                 "alignment": "left",
@@ -482,7 +482,7 @@
             "b_36": {
               "type": "text",
               "settings": {
-                "text": "<p>Vraag een zakelijk account aan en bestel het professionele assortiment met stylistenprijzen.</p>",
+                "text": "<p>Vraag een gratis zakelijk account aan bij Esmeralda Beauty en ontdek de exclusieve voordelen voor beautyprofessionals.</p>",
                 "type_preset": "paragraph",
                 "width": "fit-content",
                 "alignment": "left",
@@ -576,7 +576,7 @@
                     "b_42": {
                       "type": "text",
                       "settings": {
-                        "text": "<h5>Zakelijke prijzen</h5>",
+                        "text": "<h5>Exclusieve voordelen</h5>",
                         "type_preset": "h5",
                         "width": "fit-content",
                         "alignment": "left",
@@ -587,7 +587,7 @@
                     "b_43": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Zichtbaar zodra Esmeralda je account heeft goedgekeurd.</p>",
+                        "text": "<p>Toegang tot geselecteerde professionele aanbiedingen, zodra deze beschikbaar zijn.</p>",
                         "type_preset": "paragraph",
                         "width": "fit-content",
                         "alignment": "left",
@@ -669,7 +669,7 @@
                     "b_48": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Je bestelgeschiedenis staat klaar in je account.</p>",
+                        "text": "<p>Je bestelgeschiedenis overzichtelijk in je eigen account.</p>",
                         "type_preset": "paragraph",
                         "width": "fit-content",
                         "alignment": "left",
@@ -751,7 +751,7 @@
                     "b_53": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Advies van Esmeralda zelf bij je productkeuze.</p>",
+                        "text": "<p>Persoonlijk productadvies van Esmeralda, vanuit haar eigen praktijkervaring.</p>",
                         "type_preset": "paragraph",
                         "width": "fit-content",
                         "alignment": "left",
