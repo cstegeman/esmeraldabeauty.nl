@@ -94,11 +94,13 @@ Uitgangspunten: Salon = alleen informatie en portfolio, geen boeking. Geen autom
 - [x] Controle na afloop (gedaan 16-12: geen boekingslink meer in thema; pagina `salon` en menu `bovenbalk` aangemaakt/aangepast in de admin, gepusht naar thema): `grep -rn "1beautyafspraak" theme/` moet leeg zijn (ook in admin-menu's en footer).
 
 ### 4.2 Salonpagina (K bouwt, E levert inhoud)
-- [ ] Nieuwe pagina `salon` in de admin + sjabloon `templates/page.salon.json` (nieuw bestand: let op de pull-valkuil uit 2). Sectievolgorde: intro (tekst uit de mail; `eb-cta`/tekstsectie), foto's salon, specialisaties/behandelingen, eigen nagelwerk (standaard galerij), prijslijst, Instagram `@esmeraldabeauty.nl` (https://www.instagram.com/esmeraldabeauty.nl), afsluiter met "PASSION • EXPERTISE • EXCELLENCE". Geen wenkbrauw- of voetbehandelingen.
-- [ ] Prijslijst door Esmeralda zelf aan te passen: nieuwe sectie `sections/eb-pricelist.liquid` met blocks (groepskop en regel met naam, korte omschrijving, prijs, optioneel duur). Alles via schema-instellingen, mobiel eerst.
-- [ ] Aan de Over-pagina en homepage: de kaart Salon verwijst naar `/pages/salon` (zelfde tab).
+- [x] Nieuwe pagina `salon` in de admin + sjabloon `templates/page.salon.json` (nieuw bestand: let op de pull-valkuil uit 2). Sectievolgorde: intro (tekst uit de mail; `eb-cta`/tekstsectie), foto's salon, specialisaties/behandelingen, eigen nagelwerk (standaard galerij), prijslijst, Instagram `@esmeraldabeauty.nl` (https://www.instagram.com/esmeraldabeauty.nl), afsluiter met "PASSION • EXPERTISE • EXCELLENCE". Geen wenkbrauw- of voetbehandelingen.
+- [x] Prijslijst door Esmeralda zelf aan te passen: nieuwe sectie `sections/eb-pricelist.liquid` met blocks (groepskop en regel met naam, korte omschrijving, prijs, optioneel duur). Alles via schema-instellingen, mobiel eerst.
+- [x] Aan de Over-pagina en homepage: de kaart Salon verwijst naar `/pages/salon` (zelfde tab).
 - [ ] E: behandelingen en prijzen (komen later), foto's van de salon (ontbreken nog), definitieve specialisaties.
 - [x] Menu `bovenbalk` Salon → `/pages/salon` (gedaan). Pagina `salon` bestaat (zichtbaar, sjabloon "Standaard pagina", introtekst erin); sjabloon `page.salon.json` volgt.
+- [ ] C: in de admin pagina `salon` het sjabloon `salon` geven (Sjabloon-menu; het sjabloon staat op het live thema). Daarna werkt `/pages/salon` met de nieuwe indeling. De introtekst in de pagina-inhoud in de admin wordt dan niet meer getoond: de tekst staat in de thema-editor (sectie "opening"/"fundering").
+- [ ] E: salonfoto's (nu staat `werk-penseel.jpg` in de opening als tijdelijke foto), definitieve specialisaties, behandelingen en prijzen (sectie "Behandelingen en prijzen": groepen en regels toevoegen in de editor).
 
 ### 4.3 Homepage "Voor professionals" (K)
 - [ ] Teksten in `templates/index.json` sectie `professionals` vervangen door die uit de mail (koptekst, intro, knop "Zakelijk account aanvragen", drie punten 01 Exclusieve voordelen, 02 Snel opnieuw bestellen, 03 Persoonlijk contact). Vormgeving en indeling ongewijzigd. Geen woorden als korting, stylistenprijs of VIP.
