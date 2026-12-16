@@ -18,8 +18,8 @@
             "title": "Salon",
             "label": "",
             "text": "Professionele behandelingen, persoonlijke aandacht en vakmanschap.",
-            "button_label": "Afspraak maken",
-            "link": "https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb",
+            "button_label": "Ontdek de salon",
+            "link": "/pages/salon",
             "button_style": "dark",
             "image": "shopify://shop_images/werk-penseel.jpg"
           }
