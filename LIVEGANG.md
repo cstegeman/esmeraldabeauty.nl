@@ -88,17 +88,17 @@ De volledige teksten staan in `_handoff/teksten-esmeralda-2026-12-16.md` (daar o
 Uitgangspunten: Salon = alleen informatie en portfolio, geen boeking. Geen automatische zakelijke kortingen, geen vaste stylistenprijzen, geen VIP-programma. Luxe huisstijl behouden. Geen extra betaald abonnement of betaalde app zonder overleg: eerst kosten voorleggen aan Esmeralda.
 
 ### 4.1 Salon is alleen informatief (K)
-- [ ] Alle boekingslinks weghalen: `templates/index.json` (unit-kaart Salon, knop "Afspraak maken", ~regel 21–22), `templates/page.over.json` (kaart Salon in sectie `meer`, ~regel 557), menu `bovenbalk` in de admin (Salon wijst nu naar de boekingssite, opent extern) en de knop "Afspraak maken" in `sections/eb-topbar.liquid` (setting + standaardwaarde). Ook de schema-defaults "Afspraak maken" in `eb-units.liquid` (regel ~703, ~732) en `eb-topbar.liquid` (~137) aanpassen.
-- [ ] Knoptekst op de homepage en in de bovenbalk: **"Ontdek de salon"** → `shopify://pages/salon`.
-- [ ] `CLAUDE.md` bijwerken: de boekingslink bij "Vaste gegevens" en "Afspraken salon" vervalt.
-- [ ] Controle na afloop: `grep -rn "1beautyafspraak" theme/` moet leeg zijn (ook in admin-menu's en footer).
+- [x] Alle boekingslinks weghalen: `templates/index.json` (unit-kaart Salon, knop "Afspraak maken", ~regel 21–22), `templates/page.over.json` (kaart Salon in sectie `meer`, ~regel 557), menu `bovenbalk` in de admin (Salon wijst nu naar de boekingssite, opent extern) en de knop "Afspraak maken" in `sections/eb-topbar.liquid` (setting + standaardwaarde). Ook de schema-defaults "Afspraak maken" in `eb-units.liquid` (regel ~703, ~732) en `eb-topbar.liquid` (~137) aanpassen.
+- [x] Knoptekst op de homepage en in de bovenbalk: **"Ontdek de salon"** → `shopify://pages/salon`.
+- [x] `CLAUDE.md` bijwerken: de boekingslink bij "Vaste gegevens" en "Afspraken salon" vervalt.
+- [x] Controle na afloop (gedaan 16-12: geen boekingslink meer in thema; pagina `salon` en menu `bovenbalk` aangemaakt/aangepast in de admin, gepusht naar thema): `grep -rn "1beautyafspraak" theme/` moet leeg zijn (ook in admin-menu's en footer).
 
 ### 4.2 Salonpagina (K bouwt, E levert inhoud)
 - [ ] Nieuwe pagina `salon` in de admin + sjabloon `templates/page.salon.json` (nieuw bestand: let op de pull-valkuil uit 2). Sectievolgorde: intro (tekst uit de mail; `eb-cta`/tekstsectie), foto's salon, specialisaties/behandelingen, eigen nagelwerk (standaard galerij), prijslijst, Instagram `@esmeraldabeauty.nl` (https://www.instagram.com/esmeraldabeauty.nl), afsluiter met "PASSION • EXPERTISE • EXCELLENCE". Geen wenkbrauw- of voetbehandelingen.
 - [ ] Prijslijst door Esmeralda zelf aan te passen: nieuwe sectie `sections/eb-pricelist.liquid` met blocks (groepskop en regel met naam, korte omschrijving, prijs, optioneel duur). Alles via schema-instellingen, mobiel eerst.
 - [ ] Aan de Over-pagina en homepage: de kaart Salon verwijst naar `/pages/salon` (zelfde tab).
 - [ ] E: behandelingen en prijzen (komen later), foto's van de salon (ontbreken nog), definitieve specialisaties.
-- [ ] Menu `bovenbalk` Salon → `/pages/salon` (admin, C).
+- [x] Menu `bovenbalk` Salon → `/pages/salon` (gedaan). Pagina `salon` bestaat (zichtbaar, sjabloon "Standaard pagina", introtekst erin); sjabloon `page.salon.json` volgt.
 
 ### 4.3 Homepage "Voor professionals" (K)
 - [ ] Teksten in `templates/index.json` sectie `professionals` vervangen door die uit de mail (koptekst, intro, knop "Zakelijk account aanvragen", drie punten 01 Exclusieve voordelen, 02 Snel opnieuw bestellen, 03 Persoonlijk contact). Vormgeving en indeling ongewijzigd. Geen woorden als korting, stylistenprijs of VIP.

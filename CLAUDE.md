@@ -78,7 +78,7 @@ Legenda: **[S]** = standaard Horizon-sectie/blok met instellingen, **[M]** = maa
 ### Header en footer (alle pagina's)
 
 1. Aankondigingsbalk [S]: goud, tekst zwart. "Gratis verzending vanaf € [bedrag] · Afhalen op afspraak in de salon · Persoonlijk verzonden door Esmeralda".
-2. Bovenste balk op zwart: links het menu **Salon · Shop · Academy** (actief onderdeel goud onderstreept), rechts "Afspraak maken" en "Voor professionals" [S of M, afhankelijk van wat Horizon toelaat].
+2. Bovenste balk op zwart: links het menu **Salon · Shop · Academy** (actief onderdeel goud onderstreept), rechts "Voor professionals" (gebouwd als `eb-topbar`).
 3. Hoofdbalk zwart: zoekveld, in het midden logo (monogram + wordmark), rechts account en winkelwagen.
 4. **Logo per sjabloon [M, kleine aanpassing]:** homepage en contentpagina's tonen `wordmark-beauty`, de webshop (collectie, product, zoeken, winkelwagen) `wordmark-shop`. Maak dit een instelling (twee `image_picker`s + keuze per sjabloon), geen harde code.
 5. Categoriebalk onder de header: Nieuw, Merken, Gelpolish, BIAB, Gelpotjes, Primer & top, Nail art, Penselen, Apparatuur, Cadeaubonnen, Professionals (goud). Dit is het hoofdmenu uit Navigatie.
@@ -128,8 +128,8 @@ Volgorde en teksten staan in `_handoff/design/Over.dc.html`. Secties:
 - Adres: Rijksweg 238, 4255 GS Nieuwendijk · Telefoon: 06 41 42 16 69 · E-mail: info@esmeraldabeauty.nl
 - KvK 86892355 · btw NL004320719B29
 - Instagram: https://www.instagram.com/esmeraldabeauty.nl · TikTok: https://www.tiktok.com/@esmeraldabeauty.nl
-- Afspraak maken in de salon (ook voor "Afspraak maken" en de Salon-kaart): https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb
-- Afspraken salon: bestaande boekingssite van Esmeralda (link nog bevestigen).
+- **Salon = alleen informatie en portfolio** (besluit Esmeralda, 16-12-2026): geen online afspraken, geen knoppen "Afspraak maken"/"Boek nu", geen links naar een boekingssysteem. Knop: "Ontdek de salon" → `/pages/salon`. Behandelingen en prijzen levert Esmeralda later.
+- **Prijsbeleid By Donja:** zelfde verkoop- en actieprijzen als By Donja, niet hoger of lager. By Donja-producten nooit automatisch in eigen kortingsacties, -codes, zakelijke of VIP-kortingen; kortingen alleen op de collectie "Kortingsgeschikt". Zie `LIVEGANG.md` (4.5).
 - Tagline: Passion · Expertise · Excellence
 
 ## Al gedaan in de beheeromgeving (13 december 2026)
@@ -144,7 +144,7 @@ Dit is al ingesteld in de Shopify-admin en in de thema-editor van de ontwikkelko
 
 **Menu's** (handles):
 - `main-menu`: Nieuw, Merken (→ By Donja), Gelpolish, BIAB, Gelpotjes, Primer & top, Nail art, Penselen, Apparatuur, Materialen, Cadeaubonnen. De header gebruikt dit menu al.
-- `bovenbalk`: Salon (→ https://1beautyafspraak.nl/en/salons/esmeralda-beauty-salon-nieuwendijk-nb, opent extern), Shop (→ `/collections/all`), Academy (→ `/pages/academy`). **Nog nergens getoond:** Horizon heeft geen tweede menu boven de header. Bouw dit als `eb-`maatwerk (blok of sectie in de header-groep) met een `link_list`-instelling, standaard `bovenbalk`.
+- `bovenbalk`: Salon (→ `/pages/salon`), Shop (→ `/collections/all`), Academy (→ `/pages/academy`). Wordt getoond door `eb-topbar`. (Voorheen: Horizon heeft geen tweede menu boven de header, daarom gebouwd als `eb-`maatwerk (blok of sectie in de header-groep) met een `link_list`-instelling, standaard `bovenbalk`.)
 - `esmeralda-beauty`: Over Esmeralda, Academy, Contact. Voor de footer, **nog niet geplaatst**.
 - `klantenservice`: Verzenden en afhalen, Contact, Zoeken. Voor de footer, **nog niet geplaatst**.
 - `footer` (Voettekstmenu, alleen Zoeken) en `customer-account-main-menu` zijn standaard en ongewijzigd.
