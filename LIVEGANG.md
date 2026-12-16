@@ -107,13 +107,18 @@ Uitgangspunten: Salon = alleen informatie en portfolio, geen boeking. Geen autom
 - [ ] Knop en eventuele "Zakelijk bestellen" in `eb-units` wijzen naar de aanvraagpagina (4.4); controleer of `shopify://pages/professionals` de juiste pagina is.
 - [ ] Let op voor 4.6: de FAQ-rij "Ik ben nagelstylist, kan ik zakelijk bestellen?" belooft nog "professionele prijzen" en moet mee veranderen.
 
-### 4.4 Zakelijk account: aanvraag, goedkeuring, beheer (C, met uitzoekwerk)
-Eerst vaststellen wat het huidige Shopify-abonnement kan; native B2B-bedrijfsaccounts met goedkeuringsflow zijn naar mijn weten aan Plus gebonden (controleren in de admin of in Shopify-documentatie, niet aannemen).
-- [ ] Uitzoeken en aan Esmeralda voorleggen, **met kosten**: (a) zonder app: aanvraagpagina met formulier, klant krijgt tag `zakelijk-aanvraag`, goedkeuring = tag wijzigen naar `zakelijk`, meldingen via Shopify Flow of handmatige e-mail; (b) een betaalde B2B-/wholesale-registratie-app. Eis uit de mail: gratis aanvraag, persoonlijke goedkeuring, automatische ontvangstbevestiging, bevestiging na goedkeuring, zakelijke klanten apart te beheren (klantsegment op tag), bestelgeschiedenis (klantaccount), zakelijke facturen met bedrijfsgegevens.
-- [ ] Formuliervelden: voor- en achternaam, bedrijfsnaam, e-mail, telefoon, land, KvK/ondernemingsnummer, btw-nummer (indien van toepassing), website (optioneel), zakelijke Instagram (optioneel). Tekst boven het formulier, knop en bevestigingstekst staan in het tekstbestand.
-- [ ] Pagina `professionals` (bestaat al als verwijzing) of nieuwe pagina `zakelijk-account` met dit formulier; theme-sectie voor het formulier alleen als de standaard Horizon-sectie (formulier/contact) de velden niet dekt (dan `eb-`).
-- [ ] Facturen met bedrijfsgegevens: uitzoeken wat standaard kan (bedrijfsnaam in checkout, btw-nummer) en of een factuur-app nodig is (kosten voorleggen).
-- [ ] Voorlopig geen automatische korting voor zakelijke klanten: reguliere prijzen.
+### 4.4 Zakelijk account: eerst bespreken met Esmeralda (C), daarna eventueel bouwen
+**Status:** nog niet besproken met Esmeralda (16-12). Het voelt als een "shop in een shop"; voorlopig niets uitbreiden. Wat ze vroeg (zie tekstbestand): gratis aanvraag, persoonlijke goedkeuring, bevestigingsmails, zakelijke klanten apart beheren, bestelgeschiedenis, facturen met bedrijfsgegevens, geen automatische korting, geen vaste stylistenprijzen.
+
+Echte B2B van Shopify (bedrijfsaccounts, prijslijsten, catalogi, betaling op rekening) was lange tijd alleen voor Plus; **controleren in de admin of het huidige abonnement het ondersteunt**. Niet aannemen. Door het By Donja-prijsbeleid (4.5) is het voordeel van aparte zakelijke prijzen nu toch klein.
+
+Afgeslankt startpunt (geen app, geen extra kosten):
+- [ ] C bespreekt met E: wil ze dit nu, wat doet ze met aanvragen, komen er ooit eigen zakelijke prijzen?
+- [ ] Aanvraagpagina (nu wijst "Zakelijk account aanvragen" naar `/pages/professionals`; die pagina bestaat nog niet of is verborgen: controleren) met een standaard Shopify-formulier met de velden uit de mail (voor- en achternaam, bedrijfsnaam, e-mail, telefoon, land, KvK/ondernemingsnummer, btw-nummer, website en Instagram optioneel) en de teksten uit `_handoff/teksten-esmeralda-2026-12-16.md`. Esmeralda ontvangt de aanvraag per e-mail.
+- [ ] Goedkeuren = in de admin de tag `zakelijk` bij de klant zetten (apart te filteren via een klantsegment). Bevestigingsmail na goedkeuring handmatig, of later via Shopify Flow.
+- [ ] Bestelgeschiedenis: elke klant met een account heeft die al (klantaccounts aan laten staan).
+- [ ] Facturen met bedrijfsgegevens: later uitzoeken (checkout-instellingen voor bedrijfsnaam; factuur-app zou kosten geven, dan eerst overleg).
+- [ ] Geen automatische zakelijke korting en geen toezeggingen over prijzen op de site.
 
 ### 4.5 Prijsbeleid By Donja: per merk en product kortingen in- of uitsluiten (C, admin; K controleert in thema)
 By Donja eist dezelfde verkoop- en actieprijzen als zijzelf, niet hoger en niet lager. Producten van By Donja mogen dus niet in eigen kortingsacties, kortingscodes, zakelijke korting of VIP-korting vallen.
@@ -124,9 +129,10 @@ By Donja eist dezelfde verkoop- en actieprijzen als zijzelf, niet hoger en niet 
 - [ ] `CLAUDE.md` aanvullen met dit prijsbeleid, zodat het niet vergeten wordt bij kortingsfuncties in het thema (bijv. geen "zakelijke korting"-teksten).
 
 ### 4.6 Veelgestelde vragen op de homepage (K)
-- [ ] In `templates/index.json` sectie `faq` de vier bestaande rijen (`_accordion-row`) vervangen door de vier vragen uit de mail: verzending (zonder verwerkingstermijn invullen), afhalen (gratis, op afspraak), retourneren (14 dagen bedenktijd + link naar het retourbeleid), zakelijk bestellen (link naar het aanvraagformulier).
-- [ ] Retourlink: `/policies/refund-policy` (Instellingen › Beleid; tekst van het retourbeleid moet er dan staan, anders 404-achtig; E levert de voorwaarden).
-- [ ] Controleren in de thema-editor dat Esmeralda rijen kan toevoegen, wijzigen en verwijderen; de zes toekomstige vragen (verzendkosten, landen, betaalmethoden, productadvies, beschadigd/onvolledig, opleidingen) **niet** publiceren tot de antwoorden er zijn.
+- [x] In `templates/index.json` sectie `faq` de vier bestaande rijen (`_accordion-row`) vervangen door de vier vragen uit de mail: verzending (zonder verwerkingstermijn invullen), afhalen (gratis, op afspraak), retourneren (14 dagen bedenktijd + link naar het retourbeleid), zakelijk bestellen (link naar het aanvraagformulier).
+- [ ] Retourlink (staat erin; de pagina geeft nu 404 in de dev-server, dus het beleid ontbreekt of is leeg): `/policies/refund-policy` (Instellingen › Beleid; tekst van het retourbeleid moet er dan staan, anders 404-achtig; E levert de voorwaarden).
+- [x] Controleren dat Esmeralda rijen kan toevoegen (blok `accordion` accepteert `_accordion-row`, elke rij accepteert tekstblokken; visueel testen in de editor blijft aan Chris), wijzigen en verwijderen; de zes toekomstige vragen (verzendkosten, landen, betaalmethoden, productadvies, beschadigd/onvolledig, opleidingen) **niet** publiceren tot de antwoorden er zijn.
+- [ ] Zakelijke FAQ-link wijst naar `/pages/professionals`; wijzigen zodra 4.4 is besloten.
 
 ### 4.7 Zelfstandig beheer (K controleert, C legt uit)
 - [ ] Alles bewerkbaar in de editor: salontekst, behandelingen en prijzen (4.2), foto's nagelwerk (galerij), FAQ (4.6), teksten over zakelijke voordelen (4.3).

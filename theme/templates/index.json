@@ -1576,7 +1576,7 @@
                 "b_102": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Esmeralda verzendt elke bestelling zelf. Je ontvangt een bevestiging en een track &amp; trace-code per e-mail.</p>",
+                    "text": "<p>Iedere bestelling wordt persoonlijk en zorgvuldig door Esmeralda verwerkt en verpakt. Zodra je bestelling is verzonden, ontvang je per e-mail een track &amp; trace-code.</p>",
                     "type_preset": "rte",
                     "width": "100%",
                     "alignment": "left",
@@ -1597,7 +1597,7 @@
                 "b_104": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Ja, afhalen kan op afspraak in de salon. Kies bij het afrekenen voor afhalen en plan een moment in.</p>",
+                    "text": "<p>Ja, je kunt je bestelling gratis afhalen bij Esmeralda Beauty in Nieuwendijk. Kies tijdens het afrekenen voor afhalen. Zodra je bestelling klaarstaat, ontvang je een bevestiging.</p><p>Afhalen is uitsluitend mogelijk op afspraak.</p>",
                     "type_preset": "rte",
                     "width": "100%",
                     "alignment": "left",
@@ -1618,7 +1618,7 @@
                 "b_106": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Je hebt 14 dagen bedenktijd volgens de wettelijke regels.</p>",
+                    "text": "<p>Als consument heb je bij online aankopen in principe 14 dagen bedenktijd na ontvangst van je bestelling. Voor meer informatie over uitzonderingen, retourvoorwaarden en zakelijke bestellingen verwijzen wij je naar ons <a href=\"/policies/refund-policy\">retourbeleid</a>.</p>",
                     "type_preset": "rte",
                     "width": "100%",
                     "alignment": "left",
@@ -1633,13 +1633,13 @@
             "b_107": {
               "type": "_accordion-row",
               "settings": {
-                "heading": "Ik ben nagelstylist, kan ik zakelijk bestellen?"
+                "heading": "Ik ben nagelstyliste, kan ik zakelijk bestellen?"
               },
               "blocks": {
                 "b_108": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Ja. Vraag een zakelijk account aan; na goedkeuring zie je de professionele prijzen.</p>",
+                    "text": "<p>Jazeker! Als professionele nagelstyliste kun je gratis <a href=\"/pages/professionals\">een zakelijk account aanvragen</a> bij Esmeralda Beauty. Na goedkeuring krijg je toegang tot de beschikbare zakelijke voordelen en eventuele exclusieve aanbiedingen voor professionals.</p>",
                     "type_preset": "rte",
                     "width": "100%",
                     "alignment": "left",
