@@ -122,10 +122,15 @@ Afgeslankt startpunt (geen app, geen extra kosten):
 
 ### 4.5 Prijsbeleid By Donja: per merk en product kortingen in- of uitsluiten (C, admin; K controleert in thema)
 By Donja eist dezelfde verkoop- en actieprijzen als zijzelf, niet hoger en niet lager. Producten van By Donja mogen dus niet in eigen kortingsacties, kortingscodes, zakelijke korting of VIP-korting vallen.
-- [ ] Voorstel (native, geen app): smartcollectie **"Kortingsgeschikt"** met voorwaarden *verkoper is niet gelijk aan By Donja* en *tag is niet gelijk aan `korting-uitgesloten`*. Kortingen (codes en automatische) worden altijd beperkt tot die collectie en nooit op "alle producten" gezet. Een nieuw merk met andere voorwaarden: extra voorwaarde of tag. Per product uitsluiten: tag `korting-uitgesloten`.
-- [ ] Controleren dat een kortingscode op "specifieke collecties" een mix in het winkelwagentje goed verwerkt (By Donja-regel krijgt geen korting) met een testbestelling.
+Korting moet breed én specifiek inzetbaar blijven. Drie niveaus, allemaal native in Shopify (Kortingen), geen app:
+- **Specifiek:** bij de korting "Specifieke producten" kiezen (één of enkele producten van een ander merk of eigen product).
+- **Groep:** "Specifieke collecties" kiezen, bijvoorbeeld een categorie (penselen) of een handmatige collectie "Actie".
+- **Breed:** de collectie **"Kortingsgeschikt"** kiezen (smartcollectie met voorwaarden *verkoper is niet gelijk aan By Donja* en *tag is niet gelijk aan `korting-uitgesloten`*). Bedoeld voor zakelijke of VIP-korting en brede acties. Die collectie is bijna leeg zolang By Donja het enige merk is; ze vult zich met andere merken en eigen producten.
+- [ ] Regel: kortingen (codes en automatische) altijd op producten of collecties zetten, **nooit als korting op de hele bestelling** ("10% op alles") en nooit op "alle producten": dan telt By Donja mee en is uitsluiten niet mogelijk. Gratis verzending of een klantgroep (segment) kan los hiervan.
+- [ ] Shopify blokkeert niet dat per ongeluk een By Donja-product wordt gekozen bij "Specifieke producten": dit blijft een afspraak. Producten die uit alle brede acties moeten blijven: tag `korting-uitgesloten`.
+- [ ] Smartcollectie "Kortingsgeschikt" aanmaken (Chris, admin) en controleren dat een kortingscode op collecties een mix in het winkelwagentje goed verwerkt (By Donja-regel krijgt geen korting), met een testbestelling.
 - [ ] Actieprijzen van By Donja zet Esmeralda zelf over (verkoopprijs en doorgestreepte prijs handmatig volgens By Donja); niet automatisch.
-- [ ] Uitleg aan Esmeralda: hoe ze per product/merk bepaalt of het meedoet (tag of verkoper), en dat een korting altijd op de collectie "Kortingsgeschikt" moet staan.
+- [ ] Uitleg aan Esmeralda: hoe ze per product/merk bepaalt of het meedoet (tag of verkoper), en dat een korting altijd op producten of collecties staat (breed: "Kortingsgeschikt"), nooit op de hele bestelling.
 - [ ] `CLAUDE.md` aanvullen met dit prijsbeleid, zodat het niet vergeten wordt bij kortingsfuncties in het thema (bijv. geen "zakelijke korting"-teksten).
 
 ### 4.6 Veelgestelde vragen op de homepage (K)
