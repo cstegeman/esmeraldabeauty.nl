@@ -63,7 +63,7 @@ Eigenaar: **E** = Esmeralda, **C** = Chris, **K** = Claude (in de repo).
 
 ### Producten (C/E, admin)
 - [ ] Producten aanmaken (denk aan de kortingsregels in 4.5) met **producttype** (`Gelpolish`, `BIAB`, `Gelpotjes`, `Base, primer & top`, `Nail art`, `Penselen`, `Apparatuur`, `Materialen`, `Cadeaubon`), **verkoper** (`By Donja`) en tag `nieuw` waar van toepassing; de automatische collecties (`gelpolish`, `biab`, `gelpotjes`, `base-primer-top`, `nail-art`, `penselen`, `apparatuur`, `materialen`, `cadeaubonnen`, `by-donja`, `nieuw`) vullen zich daaruit.
-- [ ] Testproducten verwijderen.
+- [ ] Testproducten verwijderen of verbergen. Op 17-12-2026 staat op de homepage nog "D Polish Red Romance" (`/products/test-d-polish-red-romance`).
 - [ ] Nakijken dat de ronde categoriefoto's (`eb-category-chips`) en de homepage-categorietegels afbeeldingen krijgen (collectie-afbeelding of eerste product).
 
 ### Betalen, verzenden, apps (C, admin)
@@ -104,7 +104,7 @@ Uitgangspunten: Salon = alleen informatie en portfolio, geen boeking. Geen autom
 
 ### 4.3 Homepage "Voor professionals" (K)
 - [x] Teksten in `templates/index.json` sectie `professionals` vervangen door die uit de mail (koptekst, intro, knop "Zakelijk account aanvragen", drie punten 01 Exclusieve voordelen, 02 Snel opnieuw bestellen, 03 Persoonlijk contact). Vormgeving en indeling ongewijzigd. Geen woorden als korting, stylistenprijs of VIP.
-- [ ] Knop en eventuele "Zakelijk bestellen" in `eb-units` wijzen naar de aanvraagpagina (4.4); controleer of `shopify://pages/professionals` de juiste pagina is.
+- [ ] Knop en eventuele "Zakelijk bestellen" in `eb-units` wijzen naar de aanvraagpagina (4.4); controleer of `shopify://pages/professionals` de juiste pagina is. Gecontroleerd op 17-12-2026: de pagina bestaat en is zichtbaar, maar toont alleen "Nog in te vullen" (standaardsjabloon). Bovenbalk, homepage-knop en FAQ-link verwijzen ernaartoe. Vullen kan pas na 4.4.
 - [ ] Let op voor 4.6: de FAQ-rij "Ik ben nagelstylist, kan ik zakelijk bestellen?" belooft nog "professionele prijzen" en moet mee veranderen.
 
 ### 4.4 Zakelijk account: eerst bespreken met Esmeralda (C), daarna eventueel bouwen
@@ -130,7 +130,7 @@ By Donja eist dezelfde verkoop- en actieprijzen als zijzelf, niet hoger en niet 
 
 ### 4.6 Veelgestelde vragen op de homepage (K)
 - [x] In `templates/index.json` sectie `faq` de vier bestaande rijen (`_accordion-row`) vervangen door de vier vragen uit de mail: verzending (zonder verwerkingstermijn invullen), afhalen (gratis, op afspraak), retourneren (14 dagen bedenktijd + link naar het retourbeleid), zakelijk bestellen (link naar het aanvraagformulier).
-- [ ] Retourlink (staat erin; de pagina geeft nu 404 in de dev-server, dus het beleid ontbreekt of is leeg): `/policies/refund-policy` (Instellingen › Beleid; tekst van het retourbeleid moet er dan staan, anders 404-achtig; E levert de voorwaarden).
+- [ ] Retourlink (staat erin; op 17-12-2026 op de live winkel gecontroleerd: `/policies/refund-policy` geeft 404; de pagina geeft nu 404 in de dev-server, dus het beleid ontbreekt of is leeg): `/policies/refund-policy` (Instellingen › Beleid; tekst van het retourbeleid moet er dan staan, anders 404-achtig; E levert de voorwaarden).
 - [x] Controleren dat Esmeralda rijen kan toevoegen (blok `accordion` accepteert `_accordion-row`, elke rij accepteert tekstblokken; visueel testen in de editor blijft aan Chris), wijzigen en verwijderen; de zes toekomstige vragen (verzendkosten, landen, betaalmethoden, productadvies, beschadigd/onvolledig, opleidingen) **niet** publiceren tot de antwoorden er zijn.
 - [ ] Zakelijke FAQ-link wijst naar `/pages/professionals`; wijzigen zodra 4.4 is besloten.
 
