@@ -148,7 +148,7 @@ Korting moet breed én specifiek inzetbaar blijven. Drie niveaus, allemaal nativ
 
 ## 5. Handleiding voor Esmeralda: wat past ze waar aan (concept voor de overdracht)
 
-Te gebruiken als basis voor een korte uitleg (mondeling of als pdf/pagina). Stappen en menunamen in de admin controleren vóór de overdracht; sommige zijn gebaseerd op de huidige Shopify-indeling.
+Een uitgewerkt concept staat in `HANDLEIDING-ESMERALDA.md` (menunamen en knoppen gecontroleerd op 17-12-2026; open plekken staan daar tussen **[ ]**). Dit is de samenvatting.
 
 ### Zelf doen in de thema-editor (Online winkel › Thema's › Aanpassen)
 - Teksten, koppen, knoppen, links en foto's van elke sectie op de homepage, de pagina Over en de salonpagina: sectie aanklikken in de linkerkolom, veld aanpassen, opslaan.
@@ -176,6 +176,7 @@ Te gebruiken als basis voor een korte uitleg (mondeling of als pdf/pagina). Stap
 - Dingen die bij het bewerken "kapot" lijken: niets verwijderen, Chris bellen; het thema kan teruggezet worden.
 
 ### Nog te doen voor deze handleiding
-- [ ] Controleren of "Standaardtekst bewerken" de gewenste vaste teksten laat wijzigen (nl.json: add_to_cart, labels).
-- [ ] Controleren of FAQ-rijen toegevoegd kunnen worden zonder code.
+- [x] Vaste teksten: bereikbaar via ⋯-menu van de editor › "Standaard themacontent bewerken" (tabblad Themacontent); "In winkelwagen" is daar een gewoon tekstveld (gecontroleerd 17-12-2026, niet gewijzigd).
+- [x] FAQ-rijen toevoegen kan zonder code: knop "Blok toevoegen" op het blok Accordion biedt "Accordion-rij" (gecontroleerd 17-12-2026). Chris bevestigt: het kan met het plusje dat verschijnt als je over de vragen beweegt. Nog te testen: een tekstblok in een nieuwe rij zetten.
+- [ ] Beleid (Instellingen › Beleid): retourbeleid staat op "Beleid beoordelen" (dus nog niet gepubliceerd, vandaar 404), verzendbeleid, servicevoorwaarden, contactgegevens ("Vereist") en wettelijke kennisgeving zijn leeg.
 - [ ] Na keuze in 4.4 en 4.5 de stappen voor zakelijke goedkeuring en kortingen met schermafbeeldingen aanvullen.
